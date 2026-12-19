@@ -1,0 +1,23 @@
+{
+  "id": "builtin_head_wide_boxy",
+  "category": "head",
+  "name": "Wide Boxy",
+  "subtitle": "Proporsi kepala lebih lebar dan ekspresif",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607508,
+  "payload": {
+    "head": {
+      "shape": "wide_boxy",
+      "width": 0.92,
+      "height": 0.7,
+      "depth": 0.78,
+      "topCurve": 0.52,
+      "cornerRadius": 0.11
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

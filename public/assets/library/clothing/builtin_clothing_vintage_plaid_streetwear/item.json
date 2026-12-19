@@ -1,0 +1,24 @@
+{
+  "id": "builtin_clothing_vintage_plaid_streetwear",
+  "category": "clothing",
+  "name": "Vintage Plaid Streetwear",
+  "subtitle": "Kemeja Kotak-Kotak Oversized & Baggy Denim",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607573,
+  "payload": {
+    "outfitStyle": "vintage_plaid_streetwear",
+    "outfitFitting": {
+      "shirtOversize": 1.04,
+      "shirtLength": 1.02,
+      "sleeveSpread": 1.04,
+      "jeansBaggy": 1.06,
+      "hemStack": 0,
+      "shoeScale": 1
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

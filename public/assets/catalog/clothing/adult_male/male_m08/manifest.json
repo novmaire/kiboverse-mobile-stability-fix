@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "collection": "P2.2.1 Adult Male Clothing Collection",
+  "version": "2.2.1",
+  "id": "male_m08",
+  "code": "M08",
+  "name": "M08 · Blue Layered Graphic Tee",
+  "subtitle": "Kaos Biru Skyline, Inner Putih, Jeans Biru & Topi Terbalik",
+  "referencePhoto": {
+    "number": "08",
+    "file": "IMG_2691.jpeg",
+    "note": "Includes plain royal-blue backwards cap (no MLB logo) and white sneakers w/ blue wave accent (no Nike swoosh)."
+  },
+  "geometryFormat": "native_procedural_r15_skinned",
+  "geometryPath": "procedural://male_m08",
+  "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m08/thumbnail.png",
+  "materialPath": "/assets/catalog/clothing/adult_male/male_m08/material.json",
+  "hasBakedBodyOrHead": false,
+  "roles": [
+    "citizen",
+    "student"
+  ],
+  "contexts": [
+    "casual",
+    "outdoor"
+  ],
+  "formality": "casual",
+  "compatibleGenders": [
+    "male",
+    "neutral"
+  ],
+  "compatibleAgeGroups": [
+    "adult",
+    "teen",
+    "elder",
+    "child"
+  ],
+  "compatibleBodyTypes": [
+    "male_standard",
+    "female_standard",
+    "male_adult",
+    "female_adult",
+    "boy_child",
+    "girl_child",
+    "neutral_adult",
+    "elder_male",
+    "elder_female"
+  ],
+  "components": [
+    {
+      "id": "male_m08_inner",
+      "slot": "inner_top",
+      "proceduralPart": "inner_top",
+      "layeringPriority": 10,
+      "primaryColor": "#e8e8e5",
+      "secondaryColor": "#d5d5d0",
+      "accentColor": "#c7c7c2",
+      "material": "cotton_jersey",
+      "motif": "solid",
+      "cut": "regular"
+    },
+    {
+      "id": "male_m08_top",
+      "slot": "top",
+      "proceduralPart": "top",
+      "layeringPriority": 30,
+      "primaryColor": "#294b83",
+      "secondaryColor": "#dfe9fb",
+      "accentColor": "#1c3560",
+      "material": "cotton_jersey",
+      "motif": "skyline_graphic",
+      "cut": "oversized"
+    },
+    {
+      "id": "male_m08_bottom",
+      "slot": "bottom",
+      "proceduralPart": "bottom",
+      "layeringPriority": 20,
+      "primaryColor": "#7894ae",
+      "secondaryColor": "#9eb6ca",
+      "accentColor": "#c8b698",
+      "material": "denim",
+      "motif": "washed_fade",
+      "cut": "wide_baggy"
+    },
+    {
+      "id": "male_m08_shoe",
+      "slot": "footwear",
+      "proceduralPart": "footwear",
+      "layeringPriority": 15,
+      "primaryColor": "#ecece8",
+      "secondaryColor": "#294b83",
+      "accentColor": "#222630",
+      "material": "leather_rubber",
+      "motif": "wave_accent",
+      "cut": "low_top"
+    },
+    {
+      "id": "male_m08_accessory",
+      "slot": "head_accessory",
+      "proceduralPart": "head_accessory",
+      "layeringPriority": 80,
+      "primaryColor": "#264a94",
+      "secondaryColor": "#1d3975",
+      "accentColor": "#dce3f0",
+      "material": "cotton_twill",
+      "motif": "solid",
+      "cut": "fitted"
+    }
+  ]
+}

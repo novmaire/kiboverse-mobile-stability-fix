@@ -1,0 +1,24 @@
+{
+  "id": "builtin_clothing_black_flame_hoodie",
+  "category": "clothing",
+  "name": "Black Flame Hoodie",
+  "subtitle": "Hoodie Hitam Garis Api Putih & Washed Black Jeans",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797415000006,
+  "payload": {
+    "outfitStyle": "black_flame_hoodie",
+    "outfitFitting": {
+      "shirtOversize": 1,
+      "shirtLength": 1,
+      "sleeveSpread": 1,
+      "jeansBaggy": 1.08,
+      "hemStack": 0.008,
+      "shoeScale": 1
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

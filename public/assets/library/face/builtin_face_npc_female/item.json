@@ -1,0 +1,42 @@
+{
+  "id": "builtin_face_npc_female",
+  "thumbnail": "/assets/catalog/face/npc_female/thumbnail.png",
+  "category": "face",
+  "name": "NPC Female Universal Face",
+  "subtitle": "Universal NPC Face",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1,
+  "payload": {
+    "faceStyle": "npc_female",
+    "eyeConfig": {
+      "size": 1,
+      "width": 1,
+      "height": 1,
+      "spacing": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "tiltDeg": 0,
+      "irisColor": "default",
+      "irisSize": 1,
+      "pupilSize": 1,
+      "lashLength": 1,
+      "lashThickness": 1,
+      "highlightIntensity": 1,
+      "browShape": "default",
+      "browThickness": 1,
+      "browSpacing": 1,
+      "browSlit": "default",
+      "blushIntensity": 1
+    },
+    "expression": "netral",
+    "expressionIntensity": 1,
+    "gaze": {
+      "x": 0,
+      "y": 0
+    },
+    "autoBlink": true
+  }
+}

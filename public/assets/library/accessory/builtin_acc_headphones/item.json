@@ -1,0 +1,24 @@
+{
+  "id": "builtin_acc_headphones",
+  "category": "accessory",
+  "name": "Headphone",
+  "subtitle": "Preset aksesori bawaan studio",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607639,
+  "payload": {
+    "accessories": {
+      "clips": false,
+      "bows": false,
+      "flowers": false,
+      "headband": false,
+      "bonnet": false,
+      "hat": false,
+      "headphones": true
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

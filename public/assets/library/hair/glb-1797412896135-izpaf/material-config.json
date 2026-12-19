@@ -1,0 +1,54 @@
+{
+  "itemId": "glb-1797412896135-izpaf",
+  "category": "hair",
+  "externalConfig": {
+    "enabled": true,
+    "activeId": "glb-1797412896135-izpaf",
+    "fileName": "Rambut_Perak.glb",
+    "combineWithHairCap": false,
+    "fitVersion": 2,
+    "posX": 0,
+    "posY": 0.07,
+    "posZ": 0,
+    "rotXDeg": 0,
+    "rotYDeg": -10,
+    "rotZDeg": 0,
+    "scale": 1,
+    "scaleX": 0.88,
+    "scaleY": 0.78,
+    "scaleZ": 1,
+    "lockAspectRatio": false,
+    "materialMode": "original",
+    "color": "#8d6553",
+    "roughness": 0.58,
+    "metalness": 0.04
+  },
+  "materials": [
+    {
+      "index": 0,
+      "name": "HairMat",
+      "baseColorFactor": null,
+      "metallicFactor": 0,
+      "roughnessFactor": 0.75,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveFactor": null,
+      "baseColorTextureIndex": 0,
+      "normalTextureIndex": null,
+      "metallicRoughnessTextureIndex": null
+    }
+  ],
+  "textures": [
+    {
+      "index": 0,
+      "name": "texture_0",
+      "sourceImageIndex": 0,
+      "mimeType": "image/png",
+      "uri": null,
+      "embeddedInBinary": true,
+      "byteLength": 287150,
+      "extractedFile": "texture_0.png"
+    }
+  ],
+  "updatedAt": 1797468000000
+}

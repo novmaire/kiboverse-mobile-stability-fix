@@ -1,0 +1,71 @@
+{
+  "id": "char-1797480322252-b4imh",
+  "category": "character",
+  "updatedAt": 1797481671913,
+  "fitting": null,
+  "schemaVersion": 8,
+  "name": "Kibo",
+  "assetRefs": [
+    "char-1797480322252-b4imh_glb-zip-1797480322061-qhja"
+  ],
+  "assetUrlMap": {
+    "char-1797480322252-b4imh_glb-zip-1797480322061-qhja": {
+      "url": "/assets/library/character/char-1797480322252-b4imh/char-1797480322252-b4imh_glb-zip-1797480322061-qhja_Rambut_Perak.glb",
+      "fileName": "Rambut_Perak.glb",
+      "mimeType": "model/gltf-binary",
+      "sha256": "3f454d23a19dba2a8b86c2efa02d034f2d52018c5a8fb2008f29373a369e9f07",
+      "byteLength": 3018832
+    }
+  },
+  "binaries": [
+    {
+      "url": "/assets/library/character/char-1797480322252-b4imh/char-1797480322252-b4imh_glb-zip-1797480322061-qhja_Rambut_Perak.glb",
+      "fileName": "Rambut_Perak.glb",
+      "mimeType": "model/gltf-binary",
+      "sha256": "3f454d23a19dba2a8b86c2efa02d034f2d52018c5a8fb2008f29373a369e9f07",
+      "byteLength": 3018832,
+      "assetId": "char-1797480322252-b4imh_glb-zip-1797480322061-qhja",
+      "format": "glb",
+      "meshNames": [
+        "mesh_0"
+      ],
+      "hasSkins": false,
+      "materials": [
+        {
+          "index": 0,
+          "name": "HairMat",
+          "baseColorFactor": null,
+          "metallicFactor": 0,
+          "roughnessFactor": 0.75,
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "emissiveFactor": null,
+          "baseColorTextureIndex": 0,
+          "normalTextureIndex": null,
+          "metallicRoughnessTextureIndex": null
+        }
+      ],
+      "textures": [
+        {
+          "index": 0,
+          "name": "texture_0",
+          "sourceImageIndex": 0,
+          "mimeType": "image/png",
+          "uri": null,
+          "embeddedInBinary": true,
+          "byteLength": 287150,
+          "extractedFile": "texture_0.png"
+        }
+      ]
+    }
+  ],
+  "extractedTextureFiles": [
+    {
+      "slot": "hair",
+      "fileName": "texture_0.png",
+      "url": "/assets/library/character/char-1797480322252-b4imh/textures/texture_0.png",
+      "mimeType": "image/png",
+      "byteLength": 287150
+    }
+  ]
+}

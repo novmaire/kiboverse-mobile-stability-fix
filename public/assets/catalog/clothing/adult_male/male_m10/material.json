@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "presetId": "male_m10",
+  "nonDestructiveOverrideSupported": true,
+  "palette": {
+    "primary": "#486477",
+    "secondary": "#648397",
+    "accent": "#e8e6e0"
+  },
+  "layers": [
+    {
+      "componentId": "male_m10_outer",
+      "slot": "outerwear",
+      "material": "denim",
+      "motif": "contrast_stitch",
+      "roughness": 0.86,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#486477",
+        "secondary": "#364d5c",
+        "accent": "#cfb07a"
+      }
+    },
+    {
+      "componentId": "male_m10_inner",
+      "slot": "top",
+      "material": "cotton_jersey",
+      "motif": "solid",
+      "roughness": 0.82,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#e8e6e0",
+        "secondary": "#d5d2ca",
+        "accent": "#bfbcb4"
+      }
+    },
+    {
+      "componentId": "male_m10_bottom",
+      "slot": "bottom",
+      "material": "denim",
+      "motif": "washed_fade",
+      "roughness": 0.86,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#648397",
+        "secondary": "#8aa5b7",
+        "accent": "#c9b186"
+      }
+    },
+    {
+      "componentId": "male_m10_shoe",
+      "slot": "footwear",
+      "material": "canvas_rubber",
+      "motif": "toe_cap",
+      "roughness": 0.82,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#3a3d42",
+        "secondary": "#e7e3d8",
+        "accent": "#25272b"
+      }
+    }
+  ]
+}

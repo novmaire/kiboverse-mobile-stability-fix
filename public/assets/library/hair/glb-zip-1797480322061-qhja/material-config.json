@@ -1,0 +1,63 @@
+{
+  "id": "glb-zip-1797480322061-qhja",
+  "category": "hair",
+  "updatedAt": 1797480326113,
+  "fitting": {
+    "enabled": true,
+    "activeId": "glb-zip-1797480322061-qhja",
+    "fileName": "Rambut_Perak.glb",
+    "combineWithHairCap": false,
+    "fitVersion": 2,
+    "posX": 0,
+    "posY": 0.07,
+    "posZ": 0,
+    "rotXDeg": 0,
+    "rotYDeg": -10,
+    "rotZDeg": 0,
+    "scale": 1,
+    "scaleX": 0.88,
+    "scaleY": 0.78,
+    "scaleZ": 1,
+    "lockAspectRatio": false,
+    "materialMode": "original",
+    "color": "#8d6553",
+    "roughness": 0.58,
+    "metalness": 0.04
+  },
+  "extractedMaterials": [
+    {
+      "index": 0,
+      "name": "HairMat",
+      "baseColorFactor": null,
+      "metallicFactor": 0,
+      "roughnessFactor": 0.75,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveFactor": null,
+      "baseColorTextureIndex": 0,
+      "normalTextureIndex": null,
+      "metallicRoughnessTextureIndex": null
+    }
+  ],
+  "extractedTextures": [
+    {
+      "index": 0,
+      "name": "texture_0",
+      "sourceImageIndex": 0,
+      "mimeType": "image/png",
+      "uri": null,
+      "embeddedInBinary": true,
+      "byteLength": 287150,
+      "extractedFile": "texture_0.png"
+    }
+  ],
+  "extractedTextureFiles": [
+    {
+      "slot": "hair",
+      "fileName": "texture_0.png",
+      "url": "/assets/library/hair/glb-zip-1797480322061-qhja/textures/texture_0.png",
+      "mimeType": "image/png",
+      "byteLength": 287150
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema": "lumi-character-materials-v3",
+  "compatibleApps": [
+    "Roblox Animation Studio",
+    "Lumi Multi-Character Master"
+  ],
+  "characterId": "builtin-lumi-standar-utama",
+  "characterName": "Lumi - Standar Utama",
+  "characterType": "female_standard",
+  "skin": {
+    "hex": "#ecc0a3",
+    "roughness": 0.72,
+    "metalness": 0.02
+  },
+  "head": {
+    "config": {
+      "shape": "classic_rounded",
+      "width": 0.82,
+      "height": 0.74,
+      "depth": 0.76,
+      "topCurve": 0.76,
+      "cornerRadius": 0.165
+    },
+    "metrics": {
+      "halfW": 0.41,
+      "halfH": 0.37,
+      "halfD": 0.38,
+      "centerY": 0.41,
+      "chinY": 0.04,
+      "browY": 0.521,
+      "crownTopY": 0.799,
+      "frontZ": 0.38,
+      "backZ": -0.38
+    },
+    "headGlbPath": "assets/head/head.glb"
+  },
+  "face": {
+    "faceStyle": "sweet_anime",
+    "eyeConfig": {
+      "size": 1,
+      "width": 1,
+      "height": 1,
+      "spacing": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "tiltDeg": 0,
+      "irisColor": "default",
+      "irisSize": 1,
+      "pupilSize": 1,
+      "lashLength": 1,
+      "lashThickness": 1,
+      "highlightIntensity": 1,
+      "browShape": "natural",
+      "browThickness": 1.2,
+      "browSpacing": 1,
+      "browSlit": "default",
+      "blushIntensity": 1
+    },
+    "expression": "netral",
+    "expressionIntensity": 1,
+    "gaze": {
+      "x": 0,
+      "y": 0
+    },
+    "autoBlink": true,
+    "faceTexturePath": "assets/textures/face-front.png"
+  },
+  "hair": {
+    "enabled": true,
+    "assetId": "glb-1797205760610-y9qq4",
+    "name": "ponytail pink",
+    "file": "assets/hair/ponytail_pink.glb",
+    "headBoneBinding": "head",
+    "materialMode": "original",
+    "color": "#8d6553",
+    "roughness": 0.58,
+    "metalness": 0.04,
+    "transform": {
+      "pos": [
+        0,
+        0.23,
+        0
+      ],
+      "rotDeg": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.8,
+        0.68,
+        0.78
+      ]
+    }
+  },
+  "clothing": {
+    "outfitId": "lumi_pastel_default",
+    "outfitName": "Lumi Pastel Original",
+    "outfitGlbPath": "assets/clothing/outfit.glb",
+    "rawClothingGlbPath": null,
+    "clothingSpecPath": "assets/clothing/clothing-spec.json",
+    "fitting": {
+      "shirtOversize": 1.04,
+      "shirtLength": 1.02,
+      "sleeveSpread": 1.04,
+      "jeansBaggy": 1.06,
+      "hemStack": 0,
+      "shoeScale": 1
+    },
+    "customFit": null,
+    "bodyProfile": "lumi_default",
+    "bodyScale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "accessories": {
+    "config": {
+      "clips": false,
+      "bows": false,
+      "flowers": false,
+      "headband": false,
+      "bonnet": false,
+      "hat": false,
+      "headphones": false
+    },
+    "accessoriesGlbPath": null,
+    "accessorySpecPath": "assets/accessories/accessory-spec.json",
+    "externalAccessoryGlbPath": null,
+    "externalAccessoryConfig": {
+      "enabled": false,
+      "activeId": null,
+      "fileName": null,
+      "attachTarget": "head",
+      "fitVersion": 2,
+      "autoFitted": false,
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotXDeg": 0,
+      "rotYDeg": 0,
+      "rotZDeg": 0,
+      "scale": 1,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1,
+      "lockAspectRatio": true,
+      "materialMode": "original",
+      "color": "#f4b6cc",
+      "roughness": 0.48,
+      "metalness": 0.08
+    }
+  },
+  "textures": [
+    {
+      "name": "lumi-fabric-bump",
+      "path": "assets/textures/lumi-fabric-bump.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "name": "face-front",
+      "path": "assets/textures/face-front.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "lumi-leg-sock-continuous",
+      "path": "assets/textures/lumi-leg-sock-continuous.png",
+      "width": 256,
+      "height": 512
+    },
+    {
+      "name": "lumi-torso-front",
+      "path": "assets/textures/lumi-torso-front.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "lumi-torso-back",
+      "path": "assets/textures/lumi-torso-back.png",
+      "width": 512,
+      "height": 512
+    }
+  ]
+}

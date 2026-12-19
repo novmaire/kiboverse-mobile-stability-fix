@@ -1,0 +1,20 @@
+{
+  "characterId": "builtin-lumi-standar-utama",
+  "characterType": "female_standard",
+  "bodyProfile": "lumi_default",
+  "bodyScale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "head": {
+    "shape": "classic_rounded",
+    "width": 0.82,
+    "height": 0.74,
+    "depth": 0.76,
+    "topCurve": 0.76,
+    "cornerRadius": 0.165
+  },
+  "motionMode": "idle",
+  "updatedAt": 1797458659849
+}

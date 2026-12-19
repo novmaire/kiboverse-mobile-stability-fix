@@ -1,0 +1,23 @@
+{
+  "id": "builtin_body_girl_child",
+  "category": "body",
+  "name": "Anak Perempuan",
+  "subtitle": "Postur anak perempuan mungil, ringan, dan proporsional untuk animasi R15.",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797477600000,
+  "payload": {
+    "characterType": "girl_child",
+    "bodyProfile": "lumi_default",
+    "bodyScale": {
+      "x": 0.87,
+      "y": 0.78,
+      "z": 0.87
+    },
+    "skinColor": "#ecc0a3"
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

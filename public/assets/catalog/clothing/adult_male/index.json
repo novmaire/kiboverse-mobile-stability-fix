@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "collection": "KIBOVERSE P2.2.1 Adult Male Clothing Collection",
+  "version": "2.2.1",
+  "presetCount": 13,
+  "componentCount": 45,
+  "contactSheetPath": "/assets/catalog/clothing/adult_male/contact-sheet.png",
+  "presets": [
+    {
+      "id": "male_m01",
+      "code": "M01",
+      "name": "M01 · Black Tee / Wide Sweatpants",
+      "componentCount": 3,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m01/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m01/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m01/thumbnail.png",
+      "referencePhoto": {
+        "num": "01",
+        "ref": "IMG_2684.jpeg",
+        "note": "NY cap & coffee cup from photo excluded (brand/prop)."
+      }
+    },
+    {
+      "id": "male_m02",
+      "code": "M02",
+      "name": "M02 · Beige Jacket / Shirt & Tie",
+      "componentCount": 5,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m02/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m02/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m02/thumbnail.png",
+      "referencePhoto": {
+        "num": "02",
+        "ref": "IMG_2685.jpeg",
+        "note": "Shoes follow photo: off-white/cream sneakers (#EAE6DF/#D8CFC2) instead of dark neutral fallback."
+      }
+    },
+    {
+      "id": "male_m03",
+      "code": "M03",
+      "name": "M03 · Cream Number 7 Knit",
+      "componentCount": 3,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m03/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m03/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m03/thumbnail.png",
+      "referencePhoto": {
+        "num": "03",
+        "ref": "IMG_2686.jpeg",
+        "note": "Shoes follow photo: taupe/beige suede sneakers with dark rubber sole (#A79A88/#2A2825)."
+      }
+    },
+    {
+      "id": "male_m04",
+      "code": "M04",
+      "name": "M04 · Dark Plaid Shirt",
+      "componentCount": 3,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m04/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m04/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m04/thumbnail.png",
+      "referencePhoto": {
+        "num": "04",
+        "ref": "IMG_2687.jpeg",
+        "note": "Matches photo plaid shirt, light wide jeans, neutral light shoes."
+      }
+    },
+    {
+      "id": "male_m05",
+      "code": "M05",
+      "name": "M05 · Grey Raglan Sweatshirt",
+      "componentCount": 3,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m05/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m05/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m05/thumbnail.png",
+      "referencePhoto": {
+        "num": "05",
+        "ref": "IMG_2688.jpeg",
+        "note": "Micro chest print replaced with original KIBO / UNLIMITED text."
+      }
+    },
+    {
+      "id": "male_m06",
+      "code": "M06",
+      "name": "M06 · Grey Hoodie",
+      "componentCount": 3,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m06/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m06/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m06/thumbnail.png",
+      "referencePhoto": {
+        "num": "06",
+        "ref": "IMG_2689.jpeg",
+        "note": "Backwards dark cap from photo excluded (optional)."
+      }
+    },
+    {
+      "id": "male_m07",
+      "code": "M07",
+      "name": "M07 · Red Spider Graphic Tee",
+      "componentCount": 3,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m07/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m07/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m07/thumbnail.png",
+      "referencePhoto": {
+        "num": "07",
+        "ref": "IMG_2690.jpeg",
+        "note": "Shoes follow photo: white low sneakers with dark original triple stripes, grey suede toe & dark gum sole (no Adidas logo)."
+      }
+    },
+    {
+      "id": "male_m08",
+      "code": "M08",
+      "name": "M08 · Blue Layered Graphic Tee",
+      "componentCount": 5,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m08/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m08/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m08/thumbnail.png",
+      "referencePhoto": {
+        "num": "08",
+        "ref": "IMG_2691.jpeg",
+        "note": "Includes plain royal-blue backwards cap (no MLB logo) and white sneakers w/ blue wave accent (no Nike swoosh)."
+      }
+    },
+    {
+      "id": "male_m09",
+      "code": "M09",
+      "name": "M09 · Brown Suede Jacket",
+      "componentCount": 4,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m09/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m09/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m09/thumbnail.png",
+      "referencePhoto": {
+        "num": "10",
+        "ref": "IMG_2693.jpeg",
+        "note": "Shoes follow photo: cream/beige retro low sneakers (#E5E2DB/#BFA98E); vertical warm tan fade on dark jeans."
+      }
+    },
+    {
+      "id": "male_m10",
+      "code": "M10",
+      "name": "M10 · Denim Jacket",
+      "componentCount": 4,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m10/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m10/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m10/thumbnail.png",
+      "referencePhoto": {
+        "num": "11",
+        "ref": "IMG_2694.jpeg",
+        "note": "Shoes follow photo: charcoal canvas low sneakers w/ cream toe cap & foxing sole (no Converse logo)."
+      }
+    },
+    {
+      "id": "male_m11",
+      "code": "M11",
+      "name": "M11 · Beige Linen Shirt",
+      "componentCount": 3,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m11/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m11/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m11/thumbnail.png",
+      "referencePhoto": {
+        "num": "14",
+        "ref": "IMG_2697.jpeg",
+        "note": "Matches photo beige linen shirt, matte black wide straight trousers, white shoes."
+      }
+    },
+    {
+      "id": "male_m12",
+      "code": "M12",
+      "name": "M12 · Cream Navy Red Jersey 23",
+      "componentCount": 3,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m12/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m12/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m12/thumbnail.png",
+      "referencePhoto": {
+        "num": "16",
+        "ref": "IMG_2699.jpeg",
+        "note": "Shoes not visible in photo; optional neutral white/navy athletic sneakers included. Original KB/1963/CALIFORNIA crest."
+      }
+    },
+    {
+      "id": "male_m13",
+      "code": "M13",
+      "name": "M13 · Navy Plaid Homewear",
+      "componentCount": 3,
+      "manifestPath": "/assets/catalog/clothing/adult_male/male_m13/manifest.json",
+      "materialPath": "/assets/catalog/clothing/adult_male/male_m13/material.json",
+      "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m13/thumbnail.png",
+      "referencePhoto": {
+        "num": "18",
+        "ref": "IMG_2701.jpeg",
+        "note": "Homewear navy top, plaid pajama pants, matte black open-toe slide sandals."
+      }
+    }
+  ]
+}

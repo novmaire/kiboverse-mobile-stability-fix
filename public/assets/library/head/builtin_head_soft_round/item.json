@@ -1,0 +1,23 @@
+{
+  "id": "builtin_head_soft_round",
+  "category": "head",
+  "name": "Soft Round",
+  "subtitle": "Kepala bulat penuh nan lembut dengan pipi berisi proporsional",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607531,
+  "payload": {
+    "head": {
+      "shape": "soft_round",
+      "width": 0.84,
+      "height": 0.72,
+      "depth": 0.78,
+      "topCurve": 0.9,
+      "cornerRadius": 0.18
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

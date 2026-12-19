@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ep_mxsqjqeh_4gwfa",
+  "draftId": "draft_ep_mxsqjqeh_4gwfa",
+  "title": "Episode Baru",
+  "slug": "episode-baru",
+  "genre": "",
+  "language": "id",
+  "premise": "",
+  "hook": "",
+  "targetDurationSec": 0,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "fps": 30,
+  "durationSec": 0,
+  "scriptText": "",
+  "cast": [],
+  "scenes": [],
+  "cues": [],
+  "motionCues": [],
+  "expressionCues": [],
+  "visualSpec": {
+    "presetId": "kiboverse_cinematic_natural_hd_v1",
+    "presetVersion": 1,
+    "previewQuality": {
+      "renderScale": "auto",
+      "shadowQuality": "auto",
+      "antialias": true,
+      "contactShadowAo": true,
+      "dofEnabled": false
+    }
+  },
+  "audioStudio": {
+    "mixer": {
+      "masterVolume": 0.85,
+      "masterMuted": false,
+      "voVolume": 1,
+      "voMuted": false,
+      "narratorVolume": 1,
+      "narratorMuted": false,
+      "characterDialogueVolume": 1,
+      "characterDialogueMuted": false,
+      "bgmVolume": 0.2,
+      "bgmMuted": false,
+      "sfxVolume": 0.7,
+      "sfxMuted": false,
+      "bgmDuckingEnabled": true,
+      "bgmDuckingAmount": 0.45,
+      "limiterEnabled": true,
+      "voMono": true,
+      "voPan": 0,
+      "soloLayer": "none"
+    },
+    "voMode": "single",
+    "singleVo": {
+      "mediaId": null,
+      "startOffsetSec": 0,
+      "trimInSec": 0,
+      "trimOutSec": null,
+      "fadeInSec": 0,
+      "fadeOutSec": 0,
+      "volume": 1,
+      "pan": 0,
+      "muted": false
+    },
+    "speakers": [],
+    "cueVoMap": {},
+    "bgmTracks": [],
+    "sfxCues": [],
+    "mediaAssets": {}
+  },
+  "subtitleConfig": {
+    "fontFamily": "Poppins",
+    "fontWeight": 800,
+    "fontStyle": "normal",
+    "uppercase": true,
+    "sizePercent": 70,
+    "positionXPercent": 50,
+    "positionYPercent": 75,
+    "textColor": "#FFFFFF",
+    "outlineColor": "#000000",
+    "outlineWidthPx": 4,
+    "outlineOrder": "outer-stroke-first",
+    "shadowEnabled": false,
+    "goldAccentEnabled": false,
+    "backgroundColor": "transparent",
+    "backgroundOpacity": 0,
+    "letterSpacingPx": 0,
+    "timingOffsetSec": 0,
+    "showNarration": true,
+    "showDialogue": true,
+    "mode": "word-by-word",
+    "maxLines": 1,
+    "maxShortWordsPerChunk": 2,
+    "transition": "instant-vo-sync"
+  },
+  "coverConfig": {
+    "title": "",
+    "goldSubtitle": "",
+    "tagline": "",
+    "templateMode": "single",
+    "showWatermark": true,
+    "includeVideoSubtitle": false,
+    "titleFont": "Fraunces",
+    "titleColor": "#F8F7F4",
+    "subtitleColor": "#F6C453",
+    "titleSizePercent": 100,
+    "subtitleSizePercent": 100,
+    "textPosXPercent": 50,
+    "textPosYPercent": 50,
+    "singleSlot": {
+      "sourceType": "none",
+      "timecodeSec": 0,
+      "mediaId": null,
+      "fileName": null,
+      "missingMedia": false,
+      "cropXPercent": 50,
+      "cropYPercent": 50,
+      "zoom": 1
+    },
+    "collageSlots": [
+      {
+        "sourceType": "none",
+        "timecodeSec": 0,
+        "mediaId": null,
+        "fileName": null,
+        "missingMedia": false,
+        "cropXPercent": 50,
+        "cropYPercent": 50,
+        "zoom": 1
+      },
+      {
+        "sourceType": "none",
+        "timecodeSec": 0,
+        "mediaId": null,
+        "fileName": null,
+        "missingMedia": false,
+        "cropXPercent": 50,
+        "cropYPercent": 50,
+        "zoom": 1
+      },
+      {
+        "sourceType": "none",
+        "timecodeSec": 0,
+        "mediaId": null,
+        "fileName": null,
+        "missingMedia": false,
+        "cropXPercent": 50,
+        "cropYPercent": 50,
+        "zoom": 1
+      }
+    ]
+  },
+  "socialCaptions": {
+    "facebook": {
+      "hook": "",
+      "body": "",
+      "question": "",
+      "hashtags": "",
+      "includeHashtags": true,
+      "fullTextOverride": null
+    },
+    "instagram": {
+      "hook": "",
+      "body": "",
+      "question": "",
+      "hashtags": "",
+      "includeHashtags": true,
+      "fullTextOverride": null
+    },
+    "tiktok": {
+      "hook": "",
+      "body": "",
+      "question": "",
+      "hashtags": "",
+      "includeHashtags": true,
+      "fullTextOverride": null
+    }
+  },
+  "dependencyManifest": {
+    "schema": "kiboverse-episode-dependency-manifest-v1",
+    "episodeId": "ep_mxsqjqeh_4gwfa",
+    "draftId": "draft_ep_mxsqjqeh_4gwfa",
+    "updatedAt": 1797609736233,
+    "subtitleStandard": {
+      "fontFamily": "Poppins",
+      "fontWeight": 800,
+      "fontStyle": "normal",
+      "uppercase": true,
+      "sizePercent": 70,
+      "positionXPercent": 50,
+      "positionYPercent": 75,
+      "textColor": "#FFFFFF",
+      "outlineColor": "#000000",
+      "outlineWidthPx": 4,
+      "outlineOrder": "outer-stroke-first",
+      "shadowEnabled": false,
+      "goldAccentEnabled": false,
+      "backgroundColor": "transparent",
+      "backgroundOpacity": 0,
+      "letterSpacingPx": 0,
+      "timingOffsetSec": 0,
+      "showNarration": true,
+      "showDialogue": true,
+      "mode": "word-by-word",
+      "maxLines": 1,
+      "maxShortWordsPerChunk": 2,
+      "transition": "instant-vo-sync"
+    },
+    "sourceCharacters": [],
+    "assetRefs": [],
+    "unresolvedCount": 0,
+    "conflictCount": 0,
+    "mediaAssetIds": [],
+    "coverMediaIds": [],
+    "motionValidation": {
+      "totalMotionCues": 0,
+      "totalExpressionCues": 0,
+      "invalidMotionIds": [],
+      "missingActorRefs": []
+    }
+  },
+  "resetBaselineSnapshot": {
+    "capturedAt": 1797583070826,
+    "title": "Episode Baru",
+    "slug": "episode-baru",
+    "genre": "",
+    "language": "id",
+    "premise": "",
+    "hook": "",
+    "targetDurationSec": 0,
+    "scriptText": "",
+    "cast": [],
+    "scenes": [],
+    "cues": [],
+    "motionCues": [],
+    "expressionCues": [],
+    "subtitleConfig": {
+      "fontFamily": "Poppins",
+      "fontWeight": 800,
+      "fontStyle": "normal",
+      "uppercase": true,
+      "sizePercent": 70,
+      "positionXPercent": 50,
+      "positionYPercent": 75,
+      "textColor": "#FFFFFF",
+      "outlineColor": "#000000",
+      "outlineWidthPx": 4,
+      "outlineOrder": "outer-stroke-first",
+      "shadowEnabled": false,
+      "goldAccentEnabled": false,
+      "backgroundColor": "transparent",
+      "backgroundOpacity": 0,
+      "letterSpacingPx": 0,
+      "timingOffsetSec": 0,
+      "showNarration": true,
+      "showDialogue": true,
+      "mode": "word-by-word",
+      "maxLines": 1,
+      "maxShortWordsPerChunk": 2,
+      "transition": "instant-vo-sync"
+    },
+    "coverConfig": {
+      "title": "",
+      "goldSubtitle": "",
+      "tagline": "",
+      "templateMode": "single",
+      "showWatermark": true,
+      "titleFont": "Fraunces",
+      "titleColor": "#F8F7F4",
+      "subtitleColor": "#F6C453",
+      "titleSizePercent": 100,
+      "subtitleSizePercent": 100,
+      "textPosXPercent": 50,
+      "textPosYPercent": 50,
+      "singleSlot": {
+        "sourceType": "none",
+        "timecodeSec": 0,
+        "mediaId": null,
+        "fileName": null,
+        "missingMedia": false
+      },
+      "collageSlots": [
+        {
+          "sourceType": "none",
+          "timecodeSec": 0,
+          "mediaId": null,
+          "fileName": null,
+          "missingMedia": false
+        },
+        {
+          "sourceType": "none",
+          "timecodeSec": 0,
+          "mediaId": null,
+          "fileName": null,
+          "missingMedia": false
+        },
+        {
+          "sourceType": "none",
+          "timecodeSec": 0,
+          "mediaId": null,
+          "fileName": null,
+          "missingMedia": false
+        }
+      ]
+    },
+    "socialCaptions": {
+      "facebook": {
+        "hook": "",
+        "body": "",
+        "question": "",
+        "hashtags": "",
+        "includeHashtags": true,
+        "fullTextOverride": null
+      },
+      "instagram": {
+        "hook": "",
+        "body": "",
+        "question": "",
+        "hashtags": "",
+        "includeHashtags": true,
+        "fullTextOverride": null
+      },
+      "tiktok": {
+        "hook": "",
+        "body": "",
+        "question": "",
+        "hashtags": "",
+        "includeHashtags": true,
+        "fullTextOverride": null
+      }
+    }
+  },
+  "timestamps": {
+    "createdAt": 1797583070825,
+    "updatedAt": 1797583079439,
+    "lastSavedAt": 1797583079439,
+    "lastSourceSavedAt": 1797583071259
+  },
+  "sourcePersistence": {
+    "persistedToSource": true,
+    "verified": true
+  }
+}

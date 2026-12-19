@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "presetId": "male_m08",
+  "nonDestructiveOverrideSupported": true,
+  "palette": {
+    "primary": "#294b83",
+    "secondary": "#7894ae",
+    "accent": "#e8e8e5"
+  },
+  "layers": [
+    {
+      "componentId": "male_m08_inner",
+      "slot": "inner_top",
+      "material": "cotton_jersey",
+      "motif": "solid",
+      "roughness": 0.82,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#e8e8e5",
+        "secondary": "#d5d5d0",
+        "accent": "#c7c7c2"
+      }
+    },
+    {
+      "componentId": "male_m08_top",
+      "slot": "top",
+      "material": "cotton_jersey",
+      "motif": "skyline_graphic",
+      "roughness": 0.82,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#294b83",
+        "secondary": "#dfe9fb",
+        "accent": "#1c3560"
+      }
+    },
+    {
+      "componentId": "male_m08_bottom",
+      "slot": "bottom",
+      "material": "denim",
+      "motif": "washed_fade",
+      "roughness": 0.86,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#7894ae",
+        "secondary": "#9eb6ca",
+        "accent": "#c8b698"
+      }
+    },
+    {
+      "componentId": "male_m08_shoe",
+      "slot": "footwear",
+      "material": "leather_rubber",
+      "motif": "wave_accent",
+      "roughness": 0.82,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#ecece8",
+        "secondary": "#294b83",
+        "accent": "#222630"
+      }
+    },
+    {
+      "componentId": "male_m08_accessory",
+      "slot": "head_accessory",
+      "material": "cotton_twill",
+      "motif": "solid",
+      "roughness": 0.82,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#264a94",
+        "secondary": "#1d3975",
+        "accent": "#dce3f0"
+      }
+    }
+  ]
+}

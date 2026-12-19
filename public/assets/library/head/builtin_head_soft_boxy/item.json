@@ -1,0 +1,23 @@
+{
+  "id": "builtin_head_soft_boxy",
+  "category": "head",
+  "name": "Soft Boxy",
+  "subtitle": "Kotak lembut klasik dengan sudut membulat merata",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607485,
+  "payload": {
+    "head": {
+      "shape": "soft_boxy",
+      "width": 0.84,
+      "height": 0.72,
+      "depth": 0.76,
+      "topCurve": 0.14,
+      "cornerRadius": 0.14
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

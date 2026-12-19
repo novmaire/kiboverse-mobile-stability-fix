@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "collection": "P2.2.1 Adult Male Clothing Collection",
+  "version": "2.2.1",
+  "id": "male_m11",
+  "code": "M11",
+  "name": "M11 · Beige Linen Shirt",
+  "subtitle": "Kemeja Linen Beige Longgar & Celana Hitam Wide Straight",
+  "referencePhoto": {
+    "number": "14",
+    "file": "IMG_2697.jpeg",
+    "note": "Matches photo beige linen shirt, matte black wide straight trousers, white shoes."
+  },
+  "geometryFormat": "native_procedural_r15_skinned",
+  "geometryPath": "procedural://male_m11",
+  "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m11/thumbnail.png",
+  "materialPath": "/assets/catalog/clothing/adult_male/male_m11/material.json",
+  "hasBakedBodyOrHead": false,
+  "roles": [
+    "citizen",
+    "office_worker"
+  ],
+  "contexts": [
+    "casual",
+    "office",
+    "outdoor"
+  ],
+  "formality": "semi_formal",
+  "compatibleGenders": [
+    "male",
+    "neutral"
+  ],
+  "compatibleAgeGroups": [
+    "adult",
+    "teen",
+    "elder",
+    "child"
+  ],
+  "compatibleBodyTypes": [
+    "male_standard",
+    "female_standard",
+    "male_adult",
+    "female_adult",
+    "boy_child",
+    "girl_child",
+    "neutral_adult",
+    "elder_male",
+    "elder_female"
+  ],
+  "components": [
+    {
+      "id": "male_m11_top",
+      "slot": "top",
+      "proceduralPart": "top",
+      "layeringPriority": 30,
+      "primaryColor": "#b8a997",
+      "secondaryColor": "#a3927e",
+      "accentColor": "#867563",
+      "material": "linen",
+      "motif": "slub_linen",
+      "cut": "loose"
+    },
+    {
+      "id": "male_m11_bottom",
+      "slot": "bottom",
+      "proceduralPart": "bottom",
+      "layeringPriority": 20,
+      "primaryColor": "#242427",
+      "secondaryColor": "#35353a",
+      "accentColor": "#1a1a1d",
+      "material": "matte_trouser",
+      "motif": "solid",
+      "cut": "wide_straight"
+    },
+    {
+      "id": "male_m11_shoe",
+      "slot": "footwear",
+      "proceduralPart": "footwear",
+      "layeringPriority": 15,
+      "primaryColor": "#e8e7e3",
+      "secondaryColor": "#d0cfc9",
+      "accentColor": "#bdbbb5",
+      "material": "leather_rubber",
+      "motif": "solid",
+      "cut": "low_top"
+    }
+  ]
+}

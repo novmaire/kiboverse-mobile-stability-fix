@@ -1,0 +1,45 @@
+{
+  "id": "npc_male",
+  "name": "NPC Male Universal Face",
+  "category": "face",
+  "group": "Universal NPC Face",
+  "dimensionsPx": {
+    "width": 1024,
+    "height": 1024
+  },
+  "manifest": "manifest.json",
+  "texture": "netral.png",
+  "material": "material.json",
+  "thumbnail": "thumbnail.png",
+  "expressions": "expressions.json",
+  "placement": {
+    "surface": "HeadMesh",
+    "uvCenter": [
+      0.5,
+      0.5
+    ],
+    "scale": 1,
+    "aspect": "width/height",
+    "maxVerticalScale": 1.22
+  },
+  "sha256": {
+    "berbicara.png": "3b4c1ddb3b4545838b4c106ea7559d5c298b9db01f7a0146665415393d8d47fb",
+    "berkedip.png": "a7804b3d46631e668f23b37dfa690618a0460f78682ef15db264b9183c8ff2cb",
+    "bingung.png": "230f7c307605c91791fa6ca6a9260792fefe90248a5d0f8df7d277c5ae454124",
+    "expressions.json": "7abc0d7e26a7dd9e10264713e31df78839bbe8704c69123508216341ce95258e",
+    "kesal.png": "7fca84e37f0006964dc10e36214b41e7779bad02b5e66e82473aefa4fbb42a15",
+    "malu.png": "e42788de8d35fc61081bb4104fb7cbd3bc04e40a919adb03429f1d8ed59e9c50",
+    "marah.png": "12781477aab27a2f7b8d91bfc885254a53eb2da8db4cd744de7c4346eaf54e0c",
+    "material.json": "bd4509cef39f19e58f41da10cbe4750ea4b5383217552927a0a9a3f5175c1f93",
+    "menangis.png": "aa57b7ae15e3551cdf8119222f64ab245be26e6592d4c055630287bc8f95bb77",
+    "mengantuk.png": "9ff689e325f147c0567fc830aa74eb127d3ba19500ed80c0fb9dc96099ac5277",
+    "netral.png": "c5dcb25eb6f3f34ab97e692e976ca862b17e5f569f5bc054c371792d46657ca4",
+    "sedih.png": "ecf784b63fd441d2857b8ae8d45d55806470933caa45e0e45c8cd6edbf810f44",
+    "senang.png": "d16cd8764deab5ac1f2e1194bc62d66802a03233116f7b52f2b9b11f45a0f8a5",
+    "senyum.png": "7c1c5c251f6540e3143c0fe56c12eb8be6111de9b8bc5b6de808a1d078d2db49",
+    "takut.png": "8dbece92fa262fab08cbb38f7f88b281e34212b338c3a4dc3bdbe5bd31d0c8ad",
+    "terkejut.png": "7e6411c0f6db7967274a6f39f13fdb9d0a29d17ac7f8ed3b08e69b5d15ee225a",
+    "tertawa.png": "3dcb8aa046f635ef0ddf6b332d9b31a9098f15118b0b7e4a903c4638c35cfa0e",
+    "thumbnail.png": "23c763ea7f6f3552052a15cb7a8b50c5edea4078fde135cc12faaf9d623e4cf9"
+  }
+}

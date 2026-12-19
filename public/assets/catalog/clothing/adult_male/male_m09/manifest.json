@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "collection": "P2.2.1 Adult Male Clothing Collection",
+  "version": "2.2.1",
+  "id": "male_m09",
+  "code": "M09",
+  "name": "M09 · Brown Suede Jacket",
+  "subtitle": "Jaket Suede Cokelat, Kaos Hitam & Jeans Fade Vertikal",
+  "referencePhoto": {
+    "number": "10",
+    "file": "IMG_2693.jpeg",
+    "note": "Shoes follow photo: cream/beige retro low sneakers (#E5E2DB/#BFA98E); vertical warm tan fade on dark jeans."
+  },
+  "geometryFormat": "native_procedural_r15_skinned",
+  "geometryPath": "procedural://male_m09",
+  "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m09/thumbnail.png",
+  "materialPath": "/assets/catalog/clothing/adult_male/male_m09/material.json",
+  "hasBakedBodyOrHead": false,
+  "roles": [
+    "citizen",
+    "office_worker"
+  ],
+  "contexts": [
+    "casual",
+    "outdoor"
+  ],
+  "formality": "semi_formal",
+  "compatibleGenders": [
+    "male",
+    "neutral"
+  ],
+  "compatibleAgeGroups": [
+    "adult",
+    "teen",
+    "elder",
+    "child"
+  ],
+  "compatibleBodyTypes": [
+    "male_standard",
+    "female_standard",
+    "male_adult",
+    "female_adult",
+    "boy_child",
+    "girl_child",
+    "neutral_adult",
+    "elder_male",
+    "elder_female"
+  ],
+  "components": [
+    {
+      "id": "male_m09_outer",
+      "slot": "outerwear",
+      "proceduralPart": "outerwear",
+      "layeringPriority": 52,
+      "primaryColor": "#76513a",
+      "secondaryColor": "#5c3e2b",
+      "accentColor": "#98a0a8",
+      "material": "suede",
+      "motif": "solid",
+      "cut": "loose"
+    },
+    {
+      "id": "male_m09_inner",
+      "slot": "top",
+      "proceduralPart": "top",
+      "layeringPriority": 30,
+      "primaryColor": "#202022",
+      "secondaryColor": "#151517",
+      "accentColor": "#d9d9dc",
+      "material": "cotton_jersey",
+      "motif": "solid",
+      "cut": "regular"
+    },
+    {
+      "id": "male_m09_bottom",
+      "slot": "bottom",
+      "proceduralPart": "bottom",
+      "layeringPriority": 20,
+      "primaryColor": "#444348",
+      "secondaryColor": "#9f825e",
+      "accentColor": "#2a2b30",
+      "material": "denim",
+      "motif": "vertical_fade",
+      "cut": "wide_baggy"
+    },
+    {
+      "id": "male_m09_shoe",
+      "slot": "footwear",
+      "proceduralPart": "footwear",
+      "layeringPriority": 15,
+      "primaryColor": "#e5e2db",
+      "secondaryColor": "#bfa98e",
+      "accentColor": "#8d7d69",
+      "material": "suede_leather",
+      "motif": "panel_tone",
+      "cut": "low_top"
+    }
+  ]
+}

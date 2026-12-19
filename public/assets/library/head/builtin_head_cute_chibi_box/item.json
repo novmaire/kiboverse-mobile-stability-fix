@@ -1,0 +1,23 @@
+{
+  "id": "builtin_head_cute_chibi_box",
+  "category": "head",
+  "name": "Cute Chibi Box",
+  "subtitle": "Lebih pendek dan imut dengan pipi lembut",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607513,
+  "payload": {
+    "head": {
+      "shape": "cute_chibi_box",
+      "width": 0.86,
+      "height": 0.65,
+      "depth": 0.76,
+      "topCurve": 0.62,
+      "cornerRadius": 0.145
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

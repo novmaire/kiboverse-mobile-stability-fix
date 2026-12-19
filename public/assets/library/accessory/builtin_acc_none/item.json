@@ -1,0 +1,24 @@
+{
+  "id": "builtin_acc_none",
+  "category": "accessory",
+  "name": "Tanpa Aksesori",
+  "subtitle": "Semua aksesori kepala nonaktif",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607584,
+  "payload": {
+    "accessories": {
+      "clips": false,
+      "bows": false,
+      "flowers": false,
+      "headband": false,
+      "bonnet": false,
+      "hat": false,
+      "headphones": false
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

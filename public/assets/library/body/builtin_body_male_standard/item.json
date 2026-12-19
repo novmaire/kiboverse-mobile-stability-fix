@@ -1,0 +1,23 @@
+{
+  "id": "builtin_body_male_standard",
+  "category": "body",
+  "name": "Laki-laki Standar",
+  "subtitle": "Proporsi Male R15 Blocky standar dengan bahu sedikit lebih lebar dan torso lurus.",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797477600000,
+  "payload": {
+    "characterType": "male_standard",
+    "bodyProfile": "male_r15_blocky",
+    "bodyScale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "skinColor": "#ecc0a3"
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

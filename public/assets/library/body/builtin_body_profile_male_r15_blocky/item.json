@@ -1,0 +1,22 @@
+{
+  "id": "builtin_body_profile_male_r15_blocky",
+  "category": "body",
+  "name": "Male R15 Blocky Body",
+  "subtitle": "Proporsi Laki-Laki R15 Blocky",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797477600000,
+  "payload": {
+    "characterType": "male_standard",
+    "bodyProfile": "male_r15_blocky",
+    "bodyScale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

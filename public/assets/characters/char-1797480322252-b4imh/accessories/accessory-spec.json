@@ -1,0 +1,37 @@
+{
+  "characterId": "char-1797480322252-b4imh",
+  "updatedAt": 1797481669604,
+  "proceduralAccessories": {
+    "clips": false,
+    "bows": false,
+    "flowers": false,
+    "headband": false,
+    "bonnet": false,
+    "hat": false,
+    "headphones": false
+  },
+  "externalAccessoryConfig": {
+    "enabled": false,
+    "activeId": null,
+    "fileName": null,
+    "attachTarget": "head",
+    "fitVersion": 2,
+    "autoFitted": false,
+    "posX": 0,
+    "posY": 0,
+    "posZ": 0,
+    "rotXDeg": 0,
+    "rotYDeg": 0,
+    "rotZDeg": 0,
+    "scale": 1,
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1,
+    "lockAspectRatio": true,
+    "materialMode": "original",
+    "color": "#f4b6cc",
+    "roughness": 0.48,
+    "metalness": 0.08
+  },
+  "accessoryAssetMeta": null
+}

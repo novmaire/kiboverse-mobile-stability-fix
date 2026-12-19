@@ -1,0 +1,51 @@
+{
+  "characterId": "builtin-lumi-standar-utama",
+  "skinColor": "#ecc0a3",
+  "eyeConfig": {
+    "size": 1,
+    "width": 1,
+    "height": 1,
+    "spacing": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "tiltDeg": 0,
+    "irisColor": "default",
+    "irisSize": 1,
+    "pupilSize": 1,
+    "lashLength": 1,
+    "lashThickness": 1,
+    "highlightIntensity": 1,
+    "browShape": "natural",
+    "browThickness": 1.2,
+    "browSpacing": 1,
+    "browSlit": "default",
+    "blushIntensity": 1
+  },
+  "hairMaterial": {
+    "materialMode": "original",
+    "color": "#8d6553",
+    "roughness": 0.58,
+    "metalness": 0.04,
+    "extractedMaterials": [
+      {
+        "index": 0,
+        "name": "pink",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.65
+        }
+      }
+    ],
+    "extractedTextures": []
+  },
+  "clothingMaterial": null,
+  "accessoryMaterial": null,
+  "extractedTextureFiles": [],
+  "updatedAt": 1797477600000
+}

@@ -1,0 +1,23 @@
+{
+  "id": "builtin_head_soft_oval",
+  "category": "head",
+  "name": "Soft Oval",
+  "subtitle": "Siluet oval lembut proporsional dengan garis dagu halus",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607542,
+  "payload": {
+    "head": {
+      "shape": "soft_oval",
+      "width": 0.78,
+      "height": 0.78,
+      "depth": 0.74,
+      "topCurve": 0.85,
+      "cornerRadius": 0.175
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

@@ -1,0 +1,42 @@
+{
+  "id": "builtin_face_lilac_cat",
+  "category": "face",
+  "name": "Lilac Cat Slit",
+  "subtitle": "Iris ungu lilac pupil vertikal, shading mata & titik hidung",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607439,
+  "payload": {
+    "faceStyle": "lilac_cat",
+    "eyeConfig": {
+      "size": 1,
+      "width": 1,
+      "height": 1,
+      "spacing": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "tiltDeg": 0,
+      "irisColor": "default",
+      "irisSize": 1,
+      "pupilSize": 1,
+      "lashLength": 1,
+      "lashThickness": 1,
+      "highlightIntensity": 1,
+      "browShape": "default",
+      "browThickness": 1,
+      "browSpacing": 1,
+      "browSlit": "default",
+      "blushIntensity": 1
+    },
+    "expression": "netral",
+    "gaze": {
+      "x": 0,
+      "y": 0
+    },
+    "autoBlink": true
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

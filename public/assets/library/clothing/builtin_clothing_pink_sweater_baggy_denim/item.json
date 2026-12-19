@@ -1,0 +1,24 @@
+{
+  "id": "builtin_clothing_pink_sweater_baggy_denim",
+  "category": "clothing",
+  "name": "Pink Sweater Baggy Denim",
+  "subtitle": "Sweater Rajut Dusty Pink & Jeans Washed Charcoal",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797415000002,
+  "payload": {
+    "outfitStyle": "pink_sweater_baggy_denim",
+    "outfitFitting": {
+      "shirtOversize": 1,
+      "shirtLength": 1,
+      "sleeveSpread": 1,
+      "jeansBaggy": 1.08,
+      "hemStack": 0.008,
+      "shoeScale": 1
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

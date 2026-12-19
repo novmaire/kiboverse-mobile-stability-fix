@@ -1,0 +1,23 @@
+{
+  "id": "builtin_head_rounded_top_boxy",
+  "category": "head",
+  "name": "Rounded Top Boxy",
+  "subtitle": "Atas membulat natural, wajah datar & samping boxy halus",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607463,
+  "payload": {
+    "head": {
+      "shape": "rounded_top_boxy",
+      "width": 0.84,
+      "height": 0.73,
+      "depth": 0.76,
+      "topCurve": 0.68,
+      "cornerRadius": 0.115
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

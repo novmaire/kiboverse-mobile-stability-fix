@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --kibo-bg: #0B0B0D;
+  --kibo-workspace: #0E0E13;
+  --kibo-panel: #131318;
+  --kibo-surface-elevated: #1A1A22;
+  --kibo-border: #26262E;
+  --kibo-gold: #E5B454;
+  --kibo-gold-hover: #F2BA59;
+  --kibo-heading: #F8F7F4;
+  --kibo-text: #F4F3EF;
+  --kibo-text-secondary: #8C8B86;
+  --kibo-cover-accent: #F6C453;
+  --kibo-subtitle-color: #FFFFFF;
+  --kibo-subtitle-stroke: #000000;
+  --kibo-error: #F87171;
+  --kibo-error-bg: rgba(239, 68, 68, 0.14);
+  --kibo-error-border: rgba(248, 113, 113, 0.42);
+  --kibo-success: #4ADE80;
+  --kibo-success-bg: rgba(34, 197, 94, 0.14);
+  --kibo-success-border: rgba(74, 222, 128, 0.38);
+  --kibo-warning: #F6C453;
+  --kibo-warning-bg: rgba(229, 180, 84, 0.14);
+  --kibo-warning-border: rgba(229, 180, 84, 0.4);
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--kibo-bg);
+    color: var(--kibo-text);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    font-weight: 600;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-subtitle {
+    font-family: "Poppins", "Plus Jakarta Sans", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    text-transform: uppercase;
+    color: var(--kibo-subtitle-color);
+    background-color: transparent;
+    paint-order: stroke fill;
+    -webkit-text-stroke: 4px var(--kibo-subtitle-stroke);
+    text-shadow: none;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--kibo-gold);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle dark scrollbars matching the permanent Kiboverse theme */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--kibo-border) transparent;
+}

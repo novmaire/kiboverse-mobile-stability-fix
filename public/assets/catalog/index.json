@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "builtin-lumi-standar-utama",
+      "category": "character",
+      "name": "Lumi - Standar Utama",
+      "manifest": "character/builtin-lumi-standar-utama/manifest.json",
+      "model": "character/builtin-lumi-standar-utama/assets/model/character-rig.glb",
+      "material": "character/builtin-lumi-standar-utama/assets/materials/material-config.json",
+      "thumbnail": "character/builtin-lumi-standar-utama/assets/thumbnail.png",
+      "dimensionsCm": {
+        "width": 146.797,
+        "height": 195.58,
+        "depth": 71.725
+      },
+      "dimensionBasis": "Full exported rig bounds including hair and shoes",
+      "unitsPerCm": 0.017642857142857144
+    },
+    {
+      "id": "char-1797480322252-b4imh",
+      "category": "character",
+      "name": "Kibo",
+      "manifest": "character/char-1797480322252-b4imh/manifest.json",
+      "model": "character/char-1797480322252-b4imh/assets/model/character-rig.glb",
+      "material": "character/char-1797480322252-b4imh/assets/materials/material-config.json",
+      "thumbnail": "character/char-1797480322252-b4imh/assets/thumbnail.png",
+      "dimensionsCm": {
+        "width": 115.904,
+        "height": 183.389,
+        "depth": 63.409
+      },
+      "dimensionBasis": "Full exported rig bounds including hair and shoes",
+      "unitsPerCm": 0.017642857142857144
+    },
+    {
+      "id": "npc_female",
+      "name": "NPC Female Universal Face",
+      "category": "face",
+      "group": "Universal NPC Face",
+      "dimensionsPx": {
+        "width": 1024,
+        "height": 1024
+      },
+      "manifest": "face/npc_female/manifest.json",
+      "texture": "face/npc_female/netral.png",
+      "material": "face/npc_female/material.json",
+      "thumbnail": "face/npc_female/thumbnail.png"
+    },
+    {
+      "id": "npc_male",
+      "name": "NPC Male Universal Face",
+      "category": "face",
+      "group": "Universal NPC Face",
+      "dimensionsPx": {
+        "width": 1024,
+        "height": 1024
+      },
+      "manifest": "face/npc_male/manifest.json",
+      "texture": "face/npc_male/netral.png",
+      "material": "face/npc_male/material.json",
+      "thumbnail": "face/npc_male/thumbnail.png"
+    }
+  ]
+}

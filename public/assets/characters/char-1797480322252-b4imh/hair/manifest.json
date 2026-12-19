@@ -1,0 +1,62 @@
+{
+  "characterId": "char-1797480322252-b4imh",
+  "assetId": "glb-zip-1797480322061-qhja",
+  "format": "glb",
+  "updatedAt": 1797481669604,
+  "id": "glb-zip-1797480322061-qhja",
+  "name": "Kibo Hair",
+  "fileName": "Rambut_Perak.glb",
+  "mimeType": "model/gltf-binary",
+  "assetUrl": "/assets/characters/char-1797480322252-b4imh/hair.glb",
+  "sha256": "3f454d23a19dba2a8b86c2efa02d034f2d52018c5a8fb2008f29373a369e9f07",
+  "byteLength": 3018832,
+  "fitting": {
+    "enabled": true,
+    "activeId": "glb-zip-1797480322061-qhja",
+    "fileName": "Rambut_Perak.glb",
+    "combineWithHairCap": false,
+    "fitVersion": 2,
+    "posX": 0,
+    "posY": 0.07,
+    "posZ": 0,
+    "rotXDeg": 0,
+    "rotYDeg": -10,
+    "rotZDeg": 0,
+    "scale": 1,
+    "scaleX": 0.88,
+    "scaleY": 0.78,
+    "scaleZ": 1,
+    "lockAspectRatio": false,
+    "materialMode": "original",
+    "color": "#8d6553",
+    "roughness": 0.58,
+    "metalness": 0.04
+  },
+  "materials": [
+    {
+      "index": 0,
+      "name": "HairMat",
+      "baseColorFactor": null,
+      "metallicFactor": 0,
+      "roughnessFactor": 0.75,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveFactor": null,
+      "baseColorTextureIndex": 0,
+      "normalTextureIndex": null,
+      "metallicRoughnessTextureIndex": null
+    }
+  ],
+  "textures": [
+    {
+      "index": 0,
+      "name": "texture_0",
+      "sourceImageIndex": 0,
+      "mimeType": "image/png",
+      "uri": null,
+      "embeddedInBinary": true,
+      "byteLength": 287150,
+      "extractedFile": "texture_0.png"
+    }
+  ]
+}

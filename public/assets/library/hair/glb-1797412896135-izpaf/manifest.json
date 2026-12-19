@@ -1,0 +1,46 @@
+{
+  "itemId": "glb-1797412896135-izpaf",
+  "category": "hair",
+  "name": "Rambut Perak",
+  "assetRefs": [
+    "glb-1797412896135-izpaf"
+  ],
+  "assets": [
+    {
+      "refId": "glb-1797412896135-izpaf",
+      "url": "/assets/library/hair/glb-1797412896135-izpaf/glb-1797412896135-izpaf_Rambut_Perak.glb",
+      "fileName": "Rambut_Perak.glb",
+      "mimeType": "model/gltf-binary",
+      "sha256": "3f454d23a19dba2a8b86c2efa02d034f2d52018c5a8fb2008f29373a369e9f07",
+      "byteLength": 3018832,
+      "materials": [
+        {
+          "index": 0,
+          "name": "HairMat",
+          "baseColorFactor": null,
+          "metallicFactor": 0,
+          "roughnessFactor": 0.75,
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "emissiveFactor": null,
+          "baseColorTextureIndex": 0,
+          "normalTextureIndex": null,
+          "metallicRoughnessTextureIndex": null
+        }
+      ],
+      "textures": [
+        {
+          "index": 0,
+          "name": "texture_0",
+          "sourceImageIndex": 0,
+          "mimeType": "image/png",
+          "uri": null,
+          "embeddedInBinary": true,
+          "byteLength": 287150,
+          "extractedFile": "texture_0.png"
+        }
+      ]
+    }
+  ],
+  "updatedAt": 1797468000000
+}

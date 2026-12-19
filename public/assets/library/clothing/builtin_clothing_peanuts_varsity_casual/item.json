@@ -1,0 +1,24 @@
+{
+  "id": "builtin_clothing_peanuts_varsity_casual",
+  "category": "clothing",
+  "name": "Peanuts Varsity Casual",
+  "subtitle": "Varsity Krem-Mustard Peanuts & Washed Blue Denim",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797415000005,
+  "payload": {
+    "outfitStyle": "peanuts_varsity_casual",
+    "outfitFitting": {
+      "shirtOversize": 1,
+      "shirtLength": 1,
+      "sleeveSpread": 1,
+      "jeansBaggy": 1.06,
+      "hemStack": 0.006,
+      "shoeScale": 1
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

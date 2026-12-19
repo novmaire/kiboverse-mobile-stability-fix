@@ -1,0 +1,199 @@
+{
+  "schema": "lumi-clothing-spec-v2",
+  "outfitId": "peanuts_varsity_casual",
+  "outfitName": "Peanuts Varsity Casual",
+  "subtitle": "Varsity Krem-Mustard Peanuts & Washed Blue Denim",
+  "category": "Varsity Retro",
+  "description": "Atasan varsity V-neck warna krem dengan lengan mustard, trim rib hijau tua-mustard, kerah kemeja dalam garis biru-putih, motif lengkung PEANUTS dengan ilustrasi Snoopy dan angka 19 50, celana denim washed blue, serta sepatu hitam.",
+  "tags": [
+    "Varsity",
+    "Peanuts",
+    "Denim",
+    "R15"
+  ],
+  "fitting": {
+    "shirtOversize": 1,
+    "shirtLength": 1,
+    "sleeveSpread": 1,
+    "jeansBaggy": 1.06,
+    "hemStack": 0.006,
+    "shoeScale": 1
+  },
+  "customFit": null,
+  "bodyProfile": "male_r15_blocky",
+  "bodyDimensions": {
+    "id": "male_r15_blocky",
+    "label": "Male R15 Blocky Body",
+    "subtitle": "Proporsi Laki-Laki R15 Blocky",
+    "description": "Bahu sedikit lebih lebar, torso persegi panjang lurus tanpa lekukan feminin, lengan & kaki blocky proporsional, serta tangan & kaki sedikit lebih besar dengan tinggi setara Lumi.",
+    "hipsY": 1.16,
+    "headY": 1.005,
+    "torso": {
+      "w": 1.08,
+      "h": 1.04,
+      "d": 0.52,
+      "r": 0.024
+    },
+    "armPivotX": 0.765,
+    "restArmZ": 0.052,
+    "upperArm": {
+      "w": 0.4,
+      "h": 0.49,
+      "d": 0.41,
+      "r": 0.02,
+      "y": -0.255
+    },
+    "forearm": {
+      "w": 0.395,
+      "h": 0.425,
+      "d": 0.405,
+      "r": 0.02,
+      "y": -0.21
+    },
+    "hand": {
+      "w": 0.395,
+      "h": 0.24,
+      "d": 0.415,
+      "r": 0.024,
+      "y": -0.115
+    },
+    "thumb": {
+      "w": 0.115,
+      "h": 0.142,
+      "d": 0.135,
+      "r": 0.018,
+      "xOffset": 0.152,
+      "y": -0.07,
+      "z": 0.15
+    },
+    "legPivotX": 0.265,
+    "thigh": {
+      "w": 0.485,
+      "h": 0.56,
+      "d": 0.505,
+      "r": 0.02,
+      "y": -0.28
+    },
+    "shin": {
+      "w": 0.485,
+      "h": 0.43,
+      "d": 0.505,
+      "r": 0.02,
+      "y": -0.215
+    },
+    "footSoleBottomY": -0.1595,
+    "defaultShoe": {
+      "upperW": 0.495,
+      "upperH": 0.115,
+      "upperD": 0.535,
+      "upperR": 0.026,
+      "soleW": 0.515,
+      "soleH": 0.075,
+      "soleD": 0.565,
+      "soleR": 0.024
+    }
+  },
+  "outfitGlbPath": "assets/clothing/outfit.glb",
+  "rawClothingGlbPath": null,
+  "clothingAssetId": null,
+  "clothingFileName": null,
+  "clothingMimeType": null,
+  "textures": [
+    {
+      "name": "peanuts_varsity_casual-shoe-upper",
+      "path": "assets/textures/peanuts_varsity_casual-shoe-upper.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "name": "peanuts_varsity_casual-shoe-toe",
+      "path": "assets/textures/peanuts_varsity_casual-shoe-toe.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "name": "peanuts_varsity_casual-collar",
+      "path": "assets/textures/peanuts_varsity_casual-collar.png",
+      "width": 256,
+      "height": 128
+    },
+    {
+      "name": "peanuts_varsity_casual-waist-side",
+      "path": "assets/textures/peanuts_varsity_casual-waist-side.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "name": "peanuts_varsity_casual-denim-bump",
+      "path": "assets/textures/peanuts_varsity_casual-denim-bump.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "name": "peanuts_varsity_casual-waist-front",
+      "path": "assets/textures/peanuts_varsity_casual-waist-front.png",
+      "width": 512,
+      "height": 256
+    },
+    {
+      "name": "peanuts_varsity_casual-waist-back",
+      "path": "assets/textures/peanuts_varsity_casual-waist-back.png",
+      "width": 512,
+      "height": 256
+    },
+    {
+      "name": "peanuts_varsity_casual-shirt-side",
+      "path": "assets/textures/peanuts_varsity_casual-shirt-side.png",
+      "width": 256,
+      "height": 512
+    },
+    {
+      "name": "peanuts_varsity_casual-jersey-bump",
+      "path": "assets/textures/peanuts_varsity_casual-jersey-bump.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "name": "peanuts_varsity_casual-shirt-top",
+      "path": "assets/textures/peanuts_varsity_casual-shirt-top.png",
+      "width": 256,
+      "height": 128
+    },
+    {
+      "name": "peanuts_varsity_casual-shirt-front",
+      "path": "assets/textures/peanuts_varsity_casual-shirt-front.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "peanuts_varsity_casual-shirt-back",
+      "path": "assets/textures/peanuts_varsity_casual-shirt-back.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "peanuts_varsity_casual-sleeve",
+      "path": "assets/textures/peanuts_varsity_casual-sleeve.png",
+      "width": 256,
+      "height": 512
+    },
+    {
+      "name": "peanuts_varsity_casual-leg-side",
+      "path": "assets/textures/peanuts_varsity_casual-leg-side.png",
+      "width": 256,
+      "height": 1024
+    },
+    {
+      "name": "peanuts_varsity_casual-leg-front",
+      "path": "assets/textures/peanuts_varsity_casual-leg-front.png",
+      "width": 512,
+      "height": 1024
+    },
+    {
+      "name": "peanuts_varsity_casual-leg-back",
+      "path": "assets/textures/peanuts_varsity_casual-leg-back.png",
+      "width": 512,
+      "height": 1024
+    }
+  ]
+}

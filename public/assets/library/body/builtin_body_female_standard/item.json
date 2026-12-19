@@ -1,0 +1,23 @@
+{
+  "id": "builtin_body_female_standard",
+  "category": "body",
+  "name": "Perempuan Standar",
+  "subtitle": "Proporsi R15 standar lembut setara Lumi asli dengan keseimbangan tubuh klasik.",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797477600000,
+  "payload": {
+    "characterType": "female_standard",
+    "bodyProfile": "lumi_default",
+    "bodyScale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "skinColor": "#ecc0a3"
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

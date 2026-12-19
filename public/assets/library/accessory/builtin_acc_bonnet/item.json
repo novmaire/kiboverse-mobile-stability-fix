@@ -1,0 +1,24 @@
+{
+  "id": "builtin_acc_bonnet",
+  "category": "accessory",
+  "name": "Bonnet",
+  "subtitle": "Preset aksesori bawaan studio",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607625,
+  "payload": {
+    "accessories": {
+      "clips": false,
+      "bows": false,
+      "flowers": false,
+      "headband": false,
+      "bonnet": true,
+      "hat": false,
+      "headphones": false
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

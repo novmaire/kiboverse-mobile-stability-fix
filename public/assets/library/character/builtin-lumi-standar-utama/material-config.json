@@ -1,0 +1,44 @@
+{
+  "itemId": "builtin-lumi-standar-utama",
+  "category": "character",
+  "hairMaterial": {
+    "enabled": true,
+    "activeId": "glb-1797205760610-y9qq4",
+    "fileName": "ponytail_pink.glb",
+    "combineWithHairCap": false,
+    "fitVersion": 2,
+    "posX": 0,
+    "posY": 0.23,
+    "posZ": 0,
+    "rotXDeg": 0,
+    "rotYDeg": 0,
+    "rotZDeg": 0,
+    "scale": 1,
+    "scaleX": 0.8,
+    "scaleY": 0.68,
+    "scaleZ": 0.78,
+    "lockAspectRatio": false,
+    "materialMode": "original",
+    "color": "#8d6553",
+    "roughness": 0.58,
+    "metalness": 0.04
+  },
+  "materials": [
+    {
+      "index": 0,
+      "name": "pink",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.65
+      }
+    }
+  ],
+  "textures": [],
+  "updatedAt": 1797458659849
+}

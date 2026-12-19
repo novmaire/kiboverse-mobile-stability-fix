@@ -1,0 +1,24 @@
+{
+  "id": "builtin_clothing_navy_hoodie_soft_wide_pants",
+  "category": "clothing",
+  "name": "Navy Hoodie Soft Wide Pants",
+  "subtitle": "Hoodie Pullover Navy & Celana Wide Sage",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797415000003,
+  "payload": {
+    "outfitStyle": "navy_hoodie_soft_wide_pants",
+    "outfitFitting": {
+      "shirtOversize": 1,
+      "shirtLength": 1,
+      "sleeveSpread": 1,
+      "jeansBaggy": 1.1,
+      "hemStack": 0.01,
+      "shoeScale": 1
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

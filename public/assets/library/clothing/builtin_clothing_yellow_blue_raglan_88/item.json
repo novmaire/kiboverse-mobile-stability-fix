@@ -1,0 +1,24 @@
+{
+  "id": "builtin_clothing_yellow_blue_raglan_88",
+  "category": "clothing",
+  "name": "Yellow Blue Raglan 88",
+  "subtitle": "Raglan Kuning-Biru 88 & Jeans Abu Extra Wide",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797415000004,
+  "payload": {
+    "outfitStyle": "yellow_blue_raglan_88",
+    "outfitFitting": {
+      "shirtOversize": 1,
+      "shirtLength": 1,
+      "sleeveSpread": 1,
+      "jeansBaggy": 1.12,
+      "hemStack": 0.012,
+      "shoeScale": 1
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

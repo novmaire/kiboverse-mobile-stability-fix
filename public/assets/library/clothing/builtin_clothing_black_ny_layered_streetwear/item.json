@@ -1,0 +1,24 @@
+{
+  "id": "builtin_clothing_black_ny_layered_streetwear",
+  "category": "clothing",
+  "name": "Black NY Layered Streetwear",
+  "subtitle": "Kaos Hitam NY Biru, Inner Putih & Jeans Indigo",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797415000001,
+  "payload": {
+    "outfitStyle": "black_ny_layered_streetwear",
+    "outfitFitting": {
+      "shirtOversize": 1,
+      "shirtLength": 1,
+      "sleeveSpread": 1,
+      "jeansBaggy": 1.08,
+      "hemStack": 0.008,
+      "shoeScale": 1
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

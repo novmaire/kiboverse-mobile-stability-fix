@@ -1,0 +1,247 @@
+{
+  "schema": "roblox-r15-rig-spec-v1",
+  "characterId": "builtin-lumi-standar-utama",
+  "characterName": "Lumi - Standar Utama",
+  "characterType": "female_standard",
+  "bodyProfile": "lumi_default",
+  "bodyScale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "bodyDimensions": {
+    "id": "lumi_default",
+    "label": "Default Lumi",
+    "subtitle": "Proporsi Standar Lumi",
+    "description": "Proporsi tubuh standar asli karakter permanen Lumi dengan pinggul & bahu lembut.",
+    "hipsY": 1.16,
+    "headY": 1.005,
+    "torso": {
+      "w": 1,
+      "h": 1.04,
+      "d": 0.5,
+      "r": 0.055
+    },
+    "armPivotX": 0.715,
+    "restArmZ": 0.075,
+    "upperArm": {
+      "w": 0.37,
+      "h": 0.48,
+      "d": 0.39,
+      "r": 0.036,
+      "y": -0.26
+    },
+    "forearm": {
+      "w": 0.365,
+      "h": 0.42,
+      "d": 0.385,
+      "r": 0.036,
+      "y": -0.21
+    },
+    "hand": {
+      "w": 0.355,
+      "h": 0.23,
+      "d": 0.375,
+      "r": 0.042,
+      "y": -0.11
+    },
+    "thumb": {
+      "w": 0.105,
+      "h": 0.135,
+      "d": 0.125,
+      "r": 0.028,
+      "xOffset": 0.135,
+      "y": -0.068,
+      "z": 0.135
+    },
+    "legPivotX": 0.245,
+    "thigh": {
+      "w": 0.455,
+      "h": 0.56,
+      "d": 0.475,
+      "r": 0.036,
+      "y": -0.28
+    },
+    "shin": {
+      "w": 0.455,
+      "h": 0.43,
+      "d": 0.475,
+      "r": 0.036,
+      "y": -0.215
+    },
+    "footSoleBottomY": -0.1595,
+    "defaultShoe": {
+      "upperW": 0.46,
+      "upperH": 0.11,
+      "upperD": 0.495,
+      "upperR": 0.035,
+      "soleW": 0.48,
+      "soleH": 0.075,
+      "soleD": 0.525,
+      "soleR": 0.032
+    }
+  },
+  "headConfig": {
+    "shape": "classic_rounded",
+    "width": 0.82,
+    "height": 0.74,
+    "depth": 0.76,
+    "topCurve": 0.76,
+    "cornerRadius": 0.165
+  },
+  "headMetrics": {
+    "halfW": 0.41,
+    "halfH": 0.37,
+    "halfD": 0.38,
+    "centerY": 0.41,
+    "chinY": 0.04,
+    "browY": 0.521,
+    "crownTopY": 0.799,
+    "frontZ": 0.38,
+    "backZ": -0.38
+  },
+  "joints": {
+    "Root": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Hips": {
+      "parent": "Root",
+      "position": [
+        0,
+        1.16,
+        0
+      ]
+    },
+    "Torso": {
+      "parent": "Hips",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    "Head": {
+      "parent": "Torso",
+      "position": [
+        0,
+        1.005,
+        0
+      ]
+    },
+    "HairAnchor": {
+      "parent": "Head",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    "LeftUpperArm": {
+      "parent": "Torso",
+      "position": [
+        0.715,
+        1.03,
+        0
+      ],
+      "restRotationZ": 0.075
+    },
+    "RightUpperArm": {
+      "parent": "Torso",
+      "position": [
+        -0.715,
+        1.03,
+        0
+      ],
+      "restRotationZ": -0.075
+    },
+    "LeftLowerArm": {
+      "parent": "LeftUpperArm",
+      "position": [
+        0,
+        -0.51,
+        0
+      ]
+    },
+    "RightLowerArm": {
+      "parent": "RightUpperArm",
+      "position": [
+        0,
+        -0.51,
+        0
+      ]
+    },
+    "LeftHand": {
+      "parent": "LeftLowerArm",
+      "position": [
+        0,
+        -0.435,
+        0
+      ]
+    },
+    "RightHand": {
+      "parent": "RightLowerArm",
+      "position": [
+        0,
+        -0.435,
+        0
+      ]
+    },
+    "LeftUpperLeg": {
+      "parent": "Hips",
+      "position": [
+        0.245,
+        0,
+        0
+      ]
+    },
+    "RightUpperLeg": {
+      "parent": "Hips",
+      "position": [
+        -0.245,
+        0,
+        0
+      ]
+    },
+    "LeftLowerLeg": {
+      "parent": "LeftUpperLeg",
+      "position": [
+        0,
+        -0.57,
+        0
+      ]
+    },
+    "RightLowerLeg": {
+      "parent": "RightUpperLeg",
+      "position": [
+        0,
+        -0.57,
+        0
+      ]
+    },
+    "LeftFoot": {
+      "parent": "LeftLowerLeg",
+      "position": [
+        0,
+        -0.43,
+        0
+      ]
+    },
+    "RightFoot": {
+      "parent": "RightLowerLeg",
+      "position": [
+        0,
+        -0.43,
+        0
+      ]
+    }
+  }
+}

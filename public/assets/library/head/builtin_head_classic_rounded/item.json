@@ -1,0 +1,23 @@
+{
+  "id": "builtin_head_classic_rounded",
+  "category": "head",
+  "name": "Classic Rounded",
+  "subtitle": "Default standar — kepala Roblox klasik membulat halus dengan dagu lembut",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607521,
+  "payload": {
+    "head": {
+      "shape": "classic_rounded",
+      "width": 0.82,
+      "height": 0.74,
+      "depth": 0.76,
+      "topCurve": 0.76,
+      "cornerRadius": 0.165
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

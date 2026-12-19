@@ -1,0 +1,45 @@
+{
+  "id": "npc_female",
+  "name": "NPC Female Universal Face",
+  "category": "face",
+  "group": "Universal NPC Face",
+  "dimensionsPx": {
+    "width": 1024,
+    "height": 1024
+  },
+  "manifest": "manifest.json",
+  "texture": "netral.png",
+  "material": "material.json",
+  "thumbnail": "thumbnail.png",
+  "expressions": "expressions.json",
+  "placement": {
+    "surface": "HeadMesh",
+    "uvCenter": [
+      0.5,
+      0.5
+    ],
+    "scale": 1,
+    "aspect": "width/height",
+    "maxVerticalScale": 1.22
+  },
+  "sha256": {
+    "berbicara.png": "5d2e44eb8458f1c9ff6d2533b08d30bf27d8df94ad0fb272954b6170fbb4a190",
+    "berkedip.png": "9323d29fab99e7145ed2228828854208864c016d035735d75c7c7abf0ff5bbef",
+    "bingung.png": "72683c74154b3d4e3c66adf804c5a28d176e43f0593e8a5d15e599213d1bac85",
+    "expressions.json": "7abc0d7e26a7dd9e10264713e31df78839bbe8704c69123508216341ce95258e",
+    "kesal.png": "9b1711060437063ce022171e9326412994193ea1bb9e3747858141374ee68e73",
+    "malu.png": "c91c8233c877cfad0bbd312334f5d0e11011f5737afa9b1c6b732426c9540069",
+    "marah.png": "b38f3d102b4269d6ef0be49d800b7540360f9c12a1ad025b37cdb132dc669121",
+    "material.json": "4b14a13b7c989b0d1bdefe9e20e28081a918d6dd983a49c1e33263f924189e5e",
+    "menangis.png": "c2fece3f754a7aa7bc78e84931504d75ec5a59f17ec70b8770fb8f4a1b6581f0",
+    "mengantuk.png": "6b3c3d3983d7ec79d46e1773283bcfddbfd6481464e98ec318c321276cbf6995",
+    "netral.png": "70ca1ba2ead40a5d4bdff01ea2e237d29a1ed93797b4ab8b9528efe4e432979a",
+    "sedih.png": "c63dc02a4c92a439239e563b7d4b4c36e5095a137824df02075501ac42b1601b",
+    "senang.png": "353b0a2fc2b02e36de33c221f7601db90d5878dfb273503afed5b62f2f09bd28",
+    "senyum.png": "0ba35c720b1761e052106985ccfa61cb76c433fa9bf2bb6b7d7261ccb7aa7cd7",
+    "takut.png": "335fdf5122b78bf046353851a72843b011a56ffaab0edca4dc05343d182ea5fc",
+    "terkejut.png": "1bf9d95d707b0542b32bb463d5b56190418047d68807a0c9bfcc48ba77095b78",
+    "tertawa.png": "66df62e58c73156f754328f2bcf985f145fd09c4415d12d4cbcf60add8a5c9f9",
+    "thumbnail.png": "8db235f50910b6d4d023d15ddd927819000f43fdf34f91cad6d759b2192e9c91"
+  }
+}

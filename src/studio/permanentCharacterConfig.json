@@ -1,0 +1,112 @@
+{
+  "id": "builtin-lumi-standar-utama",
+  "name": "Lumi - Standar Utama",
+  "characterType": "female_standard",
+  "bodyProfile": "lumi_default",
+  "schemaVersion": 8,
+  "head": {
+    "shape": "classic_rounded",
+    "width": 0.82,
+    "height": 0.74,
+    "depth": 0.76,
+    "topCurve": 0.76,
+    "cornerRadius": 0.165
+  },
+  "faceStyle": "sweet_anime",
+  "eyeConfig": {
+    "size": 1,
+    "width": 1,
+    "height": 1,
+    "spacing": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "tiltDeg": 0,
+    "irisColor": "default",
+    "irisSize": 1,
+    "pupilSize": 1,
+    "lashLength": 1,
+    "lashThickness": 1,
+    "highlightIntensity": 1,
+    "browShape": "natural",
+    "browThickness": 1.2,
+    "browSpacing": 1,
+    "browSlit": "default",
+    "blushIntensity": 1
+  },
+  "gaze": {
+    "x": 0,
+    "y": 0
+  },
+  "autoBlink": true,
+  "expression": "netral",
+  "skinColor": "#ecc0a3",
+  "outfitStyle": "lumi_pastel_default",
+  "outfitFitting": {
+    "shirtOversize": 1.04,
+    "shirtLength": 1.02,
+    "sleeveSpread": 1.04,
+    "jeansBaggy": 1.06,
+    "hemStack": 0,
+    "shoeScale": 1
+  },
+  "bodyScale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "accessories": {
+    "clips": false,
+    "bows": false,
+    "flowers": false,
+    "headband": false,
+    "bonnet": false,
+    "hat": false,
+    "headphones": false
+  },
+  "hairAsset": {
+    "id": "glb-1797205760610-y9qq4",
+    "name": "ponytail pink",
+    "fileName": "ponytail_pink.glb",
+    "assetUrl": "/assets/hair/permanent-hair.glb",
+    "mimeType": "model/gltf-binary",
+    "headBoneBinding": "head"
+  },
+  "externalConfig": {
+    "enabled": true,
+    "activeId": "glb-1797205760610-y9qq4",
+    "fileName": "ponytail_pink.glb",
+    "combineWithHairCap": false,
+    "fitVersion": 2,
+    "posX": 0,
+    "posY": 0.23,
+    "posZ": 0,
+    "rotXDeg": 0,
+    "rotYDeg": 0,
+    "rotZDeg": 0,
+    "scale": 1,
+    "scaleX": 0.8,
+    "scaleY": 0.68,
+    "scaleZ": 0.78,
+    "lockAspectRatio": false,
+    "materialMode": "original",
+    "color": "#8d6553",
+    "roughness": 0.58,
+    "metalness": 0.04
+  },
+  "motionMode": "idle",
+  "outlineOn": false,
+  "showReference": false,
+  "camera": {
+    "pos": [
+      1.9448,
+      1.8665,
+      6.338
+    ],
+    "target": [
+      0,
+      1.56,
+      0
+    ],
+    "activeView": null
+  }
+}

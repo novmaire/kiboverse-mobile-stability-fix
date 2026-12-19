@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "collection": "P2.2.1 Adult Male Clothing Collection",
+  "version": "2.2.1",
+  "id": "male_m06",
+  "code": "M06",
+  "name": "M06 · Grey Hoodie",
+  "subtitle": "Hoodie Abu Pullover & Jeans Washed Abu",
+  "referencePhoto": {
+    "number": "06",
+    "file": "IMG_2689.jpeg",
+    "note": "Backwards dark cap from photo excluded (optional)."
+  },
+  "geometryFormat": "native_procedural_r15_skinned",
+  "geometryPath": "procedural://male_m06",
+  "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m06/thumbnail.png",
+  "materialPath": "/assets/catalog/clothing/adult_male/male_m06/material.json",
+  "hasBakedBodyOrHead": false,
+  "roles": [
+    "citizen",
+    "student"
+  ],
+  "contexts": [
+    "casual",
+    "outdoor",
+    "sports"
+  ],
+  "formality": "casual",
+  "compatibleGenders": [
+    "male",
+    "neutral"
+  ],
+  "compatibleAgeGroups": [
+    "adult",
+    "teen",
+    "elder",
+    "child"
+  ],
+  "compatibleBodyTypes": [
+    "male_standard",
+    "female_standard",
+    "male_adult",
+    "female_adult",
+    "boy_child",
+    "girl_child",
+    "neutral_adult",
+    "elder_male",
+    "elder_female"
+  ],
+  "components": [
+    {
+      "id": "male_m06_outer",
+      "slot": "outerwear",
+      "proceduralPart": "outerwear",
+      "layeringPriority": 52,
+      "primaryColor": "#999b9e",
+      "secondaryColor": "#808286",
+      "accentColor": "#c9cbce",
+      "material": "heavy_fleece",
+      "motif": "heather_solid",
+      "cut": "oversized"
+    },
+    {
+      "id": "male_m06_bottom",
+      "slot": "bottom",
+      "proceduralPart": "bottom",
+      "layeringPriority": 20,
+      "primaryColor": "#77797d",
+      "secondaryColor": "#a2a4a8",
+      "accentColor": "#595b5f",
+      "material": "denim",
+      "motif": "acid_wash",
+      "cut": "wide_straight"
+    },
+    {
+      "id": "male_m06_shoe",
+      "slot": "footwear",
+      "proceduralPart": "footwear",
+      "layeringPriority": 15,
+      "primaryColor": "#dddedb",
+      "secondaryColor": "#77797e",
+      "accentColor": "#242529",
+      "material": "mesh_rubber",
+      "motif": "panel_tone",
+      "cut": "low_top"
+    }
+  ]
+}

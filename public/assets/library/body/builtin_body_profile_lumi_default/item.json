@@ -1,0 +1,22 @@
+{
+  "id": "builtin_body_profile_lumi_default",
+  "category": "body",
+  "name": "Default Lumi",
+  "subtitle": "Proporsi Standar Lumi",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797477600000,
+  "payload": {
+    "characterType": "female_standard",
+    "bodyProfile": "lumi_default",
+    "bodyScale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

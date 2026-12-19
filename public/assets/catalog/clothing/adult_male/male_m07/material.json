@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "presetId": "male_m07",
+  "nonDestructiveOverrideSupported": true,
+  "palette": {
+    "primary": "#202023",
+    "secondary": "#35363a",
+    "accent": "#a62b32"
+  },
+  "layers": [
+    {
+      "componentId": "male_m07_top",
+      "slot": "top",
+      "material": "washed_cotton",
+      "motif": "spider_graphic",
+      "roughness": 0.82,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#202023",
+        "secondary": "#a62b32",
+        "accent": "#2c2c30"
+      }
+    },
+    {
+      "componentId": "male_m07_bottom",
+      "slot": "bottom",
+      "material": "denim",
+      "motif": "washed_fade",
+      "roughness": 0.86,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#35363a",
+        "secondary": "#5a5c62",
+        "accent": "#4b4c52"
+      }
+    },
+    {
+      "componentId": "male_m07_shoe",
+      "slot": "footwear",
+      "material": "leather_suede_gum",
+      "motif": "side_stripes",
+      "roughness": 0.94,
+      "metalness": 0.03,
+      "colors": {
+        "primary": "#ecece8",
+        "secondary": "#1e1f22",
+        "accent": "#453528"
+      }
+    }
+  ]
+}

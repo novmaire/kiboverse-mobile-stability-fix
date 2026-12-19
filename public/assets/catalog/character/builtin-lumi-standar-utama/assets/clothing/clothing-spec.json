@@ -1,0 +1,126 @@
+{
+  "schema": "lumi-clothing-spec-v2",
+  "outfitId": "lumi_pastel_default",
+  "outfitName": "Lumi Pastel Original",
+  "subtitle": "Setelan Overall Stroberi",
+  "category": "Default Lumi",
+  "description": "Setelan karakter permanen Lumi: overall stroberi pastel polkadot, blus renda putih, rok lipit, kaus kaki tinggi, dan sepatu pink.",
+  "tags": [
+    "Default",
+    "Pastel",
+    "R15"
+  ],
+  "fitting": {
+    "shirtOversize": 1.04,
+    "shirtLength": 1.02,
+    "sleeveSpread": 1.04,
+    "jeansBaggy": 1.06,
+    "hemStack": 0,
+    "shoeScale": 1
+  },
+  "customFit": null,
+  "bodyProfile": "lumi_default",
+  "bodyDimensions": {
+    "id": "lumi_default",
+    "label": "Default Lumi",
+    "subtitle": "Proporsi Standar Lumi",
+    "description": "Proporsi tubuh standar asli karakter permanen Lumi dengan pinggul & bahu lembut.",
+    "hipsY": 1.16,
+    "headY": 1.005,
+    "torso": {
+      "w": 1,
+      "h": 1.04,
+      "d": 0.5,
+      "r": 0.055
+    },
+    "armPivotX": 0.715,
+    "restArmZ": 0.075,
+    "upperArm": {
+      "w": 0.37,
+      "h": 0.48,
+      "d": 0.39,
+      "r": 0.036,
+      "y": -0.26
+    },
+    "forearm": {
+      "w": 0.365,
+      "h": 0.42,
+      "d": 0.385,
+      "r": 0.036,
+      "y": -0.21
+    },
+    "hand": {
+      "w": 0.355,
+      "h": 0.23,
+      "d": 0.375,
+      "r": 0.042,
+      "y": -0.11
+    },
+    "thumb": {
+      "w": 0.105,
+      "h": 0.135,
+      "d": 0.125,
+      "r": 0.028,
+      "xOffset": 0.135,
+      "y": -0.068,
+      "z": 0.135
+    },
+    "legPivotX": 0.245,
+    "thigh": {
+      "w": 0.455,
+      "h": 0.56,
+      "d": 0.475,
+      "r": 0.036,
+      "y": -0.28
+    },
+    "shin": {
+      "w": 0.455,
+      "h": 0.43,
+      "d": 0.475,
+      "r": 0.036,
+      "y": -0.215
+    },
+    "footSoleBottomY": -0.1595,
+    "defaultShoe": {
+      "upperW": 0.46,
+      "upperH": 0.11,
+      "upperD": 0.495,
+      "upperR": 0.035,
+      "soleW": 0.48,
+      "soleH": 0.075,
+      "soleD": 0.525,
+      "soleR": 0.032
+    }
+  },
+  "outfitGlbPath": "assets/clothing/outfit.glb",
+  "rawClothingGlbPath": null,
+  "clothingAssetId": null,
+  "clothingFileName": null,
+  "clothingMimeType": null,
+  "textures": [
+    {
+      "name": "lumi-fabric-bump",
+      "path": "assets/textures/lumi-fabric-bump.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "name": "lumi-leg-sock-continuous",
+      "path": "assets/textures/lumi-leg-sock-continuous.png",
+      "width": 256,
+      "height": 512
+    },
+    {
+      "name": "lumi-torso-front",
+      "path": "assets/textures/lumi-torso-front.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "lumi-torso-back",
+      "path": "assets/textures/lumi-torso-back.png",
+      "width": 512,
+      "height": 512
+    }
+  ]
+}

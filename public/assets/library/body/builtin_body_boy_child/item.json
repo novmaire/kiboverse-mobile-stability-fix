@@ -1,0 +1,23 @@
+{
+  "id": "builtin_body_boy_child",
+  "category": "body",
+  "name": "Anak Laki-laki",
+  "subtitle": "Postur anak laki-laki lebih ringkas dan lebih pendek dengan gaya blocky R15.",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797477600000,
+  "payload": {
+    "characterType": "boy_child",
+    "bodyProfile": "male_r15_blocky",
+    "bodyScale": {
+      "x": 0.89,
+      "y": 0.8,
+      "z": 0.89
+    },
+    "skinColor": "#ecc0a3"
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

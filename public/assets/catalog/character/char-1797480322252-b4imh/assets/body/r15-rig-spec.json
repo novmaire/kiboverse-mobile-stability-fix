@@ -1,0 +1,247 @@
+{
+  "schema": "roblox-r15-rig-spec-v1",
+  "characterId": "char-1797480322252-b4imh",
+  "characterName": "Kibo",
+  "characterType": "male_standard",
+  "bodyProfile": "male_r15_blocky",
+  "bodyScale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "bodyDimensions": {
+    "id": "male_r15_blocky",
+    "label": "Male R15 Blocky Body",
+    "subtitle": "Proporsi Laki-Laki R15 Blocky",
+    "description": "Bahu sedikit lebih lebar, torso persegi panjang lurus tanpa lekukan feminin, lengan & kaki blocky proporsional, serta tangan & kaki sedikit lebih besar dengan tinggi setara Lumi.",
+    "hipsY": 1.16,
+    "headY": 1.005,
+    "torso": {
+      "w": 1.08,
+      "h": 1.04,
+      "d": 0.52,
+      "r": 0.024
+    },
+    "armPivotX": 0.765,
+    "restArmZ": 0.052,
+    "upperArm": {
+      "w": 0.4,
+      "h": 0.49,
+      "d": 0.41,
+      "r": 0.02,
+      "y": -0.255
+    },
+    "forearm": {
+      "w": 0.395,
+      "h": 0.425,
+      "d": 0.405,
+      "r": 0.02,
+      "y": -0.21
+    },
+    "hand": {
+      "w": 0.395,
+      "h": 0.24,
+      "d": 0.415,
+      "r": 0.024,
+      "y": -0.115
+    },
+    "thumb": {
+      "w": 0.115,
+      "h": 0.142,
+      "d": 0.135,
+      "r": 0.018,
+      "xOffset": 0.152,
+      "y": -0.07,
+      "z": 0.15
+    },
+    "legPivotX": 0.265,
+    "thigh": {
+      "w": 0.485,
+      "h": 0.56,
+      "d": 0.505,
+      "r": 0.02,
+      "y": -0.28
+    },
+    "shin": {
+      "w": 0.485,
+      "h": 0.43,
+      "d": 0.505,
+      "r": 0.02,
+      "y": -0.215
+    },
+    "footSoleBottomY": -0.1595,
+    "defaultShoe": {
+      "upperW": 0.495,
+      "upperH": 0.115,
+      "upperD": 0.535,
+      "upperR": 0.026,
+      "soleW": 0.515,
+      "soleH": 0.075,
+      "soleD": 0.565,
+      "soleR": 0.024
+    }
+  },
+  "headConfig": {
+    "shape": "classic_rounded",
+    "width": 0.82,
+    "height": 0.74,
+    "depth": 0.76,
+    "topCurve": 0.76,
+    "cornerRadius": 0.165
+  },
+  "headMetrics": {
+    "halfW": 0.41,
+    "halfH": 0.37,
+    "halfD": 0.38,
+    "centerY": 0.41,
+    "chinY": 0.04,
+    "browY": 0.521,
+    "crownTopY": 0.799,
+    "frontZ": 0.38,
+    "backZ": -0.38
+  },
+  "joints": {
+    "Root": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Hips": {
+      "parent": "Root",
+      "position": [
+        0,
+        1.16,
+        0
+      ]
+    },
+    "Torso": {
+      "parent": "Hips",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    "Head": {
+      "parent": "Torso",
+      "position": [
+        0,
+        1.005,
+        0
+      ]
+    },
+    "HairAnchor": {
+      "parent": "Head",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    "LeftUpperArm": {
+      "parent": "Torso",
+      "position": [
+        0.765,
+        1.03,
+        0
+      ],
+      "restRotationZ": 0.052
+    },
+    "RightUpperArm": {
+      "parent": "Torso",
+      "position": [
+        -0.765,
+        1.03,
+        0
+      ],
+      "restRotationZ": -0.052
+    },
+    "LeftLowerArm": {
+      "parent": "LeftUpperArm",
+      "position": [
+        0,
+        -0.51,
+        0
+      ]
+    },
+    "RightLowerArm": {
+      "parent": "RightUpperArm",
+      "position": [
+        0,
+        -0.51,
+        0
+      ]
+    },
+    "LeftHand": {
+      "parent": "LeftLowerArm",
+      "position": [
+        0,
+        -0.435,
+        0
+      ]
+    },
+    "RightHand": {
+      "parent": "RightLowerArm",
+      "position": [
+        0,
+        -0.435,
+        0
+      ]
+    },
+    "LeftUpperLeg": {
+      "parent": "Hips",
+      "position": [
+        0.265,
+        0,
+        0
+      ]
+    },
+    "RightUpperLeg": {
+      "parent": "Hips",
+      "position": [
+        -0.265,
+        0,
+        0
+      ]
+    },
+    "LeftLowerLeg": {
+      "parent": "LeftUpperLeg",
+      "position": [
+        0,
+        -0.57,
+        0
+      ]
+    },
+    "RightLowerLeg": {
+      "parent": "RightUpperLeg",
+      "position": [
+        0,
+        -0.57,
+        0
+      ]
+    },
+    "LeftFoot": {
+      "parent": "LeftLowerLeg",
+      "position": [
+        0,
+        -0.43,
+        0
+      ]
+    },
+    "RightFoot": {
+      "parent": "RightLowerLeg",
+      "position": [
+        0,
+        -0.43,
+        0
+      ]
+    }
+  }
+}

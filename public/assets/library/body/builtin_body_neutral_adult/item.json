@@ -1,0 +1,23 @@
+{
+  "id": "builtin_body_neutral_adult",
+  "category": "body",
+  "name": "Dewasa Netral",
+  "subtitle": "Postur dewasa netral yang seimbang untuk karakter unisex modern.",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797477600000,
+  "payload": {
+    "characterType": "neutral_adult",
+    "bodyProfile": "lumi_default",
+    "bodyScale": {
+      "x": 1.02,
+      "y": 1.04,
+      "z": 1.01
+    },
+    "skinColor": "#ecc0a3"
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

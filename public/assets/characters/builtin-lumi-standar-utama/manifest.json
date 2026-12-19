@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 8,
+  "characterId": "builtin-lumi-standar-utama",
+  "characterName": "Lumi - Standar Utama",
+  "independentAssetScope": "/assets/characters/builtin-lumi-standar-utama/",
+  "hairAsset": {
+    "id": "glb-1797205760610-y9qq4",
+    "name": "ponytail pink",
+    "fileName": "ponytail_pink.glb",
+    "mimeType": "model/gltf-binary",
+    "assetUrl": "/assets/characters/builtin-lumi-standar-utama/hair.glb",
+    "sha256": "5a621496dbc7ab7d24035b16c4ddb3e27f574ae39e9490a4ecd7254e8cb10a70",
+    "byteLength": 7405480,
+    "fitting": {
+      "enabled": true,
+      "activeId": "glb-1797205760610-y9qq4",
+      "fileName": "ponytail_pink.glb",
+      "combineWithHairCap": false,
+      "fitVersion": 2,
+      "posX": 0,
+      "posY": 0.23,
+      "posZ": 0,
+      "rotXDeg": 0,
+      "rotYDeg": 0,
+      "rotZDeg": 0,
+      "scale": 1,
+      "scaleX": 0.8,
+      "scaleY": 0.68,
+      "scaleZ": 0.78,
+      "lockAspectRatio": false,
+      "materialMode": "original",
+      "color": "#8d6553",
+      "roughness": 0.58,
+      "metalness": 0.04
+    },
+    "materials": [
+      {
+        "index": 0,
+        "name": "pink",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.65
+        }
+      }
+    ],
+    "textures": []
+  },
+  "clothingAsset": null,
+  "accessoryAsset": null,
+  "extractedTextureFiles": [],
+  "updatedAt": 1797477600000
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "lumi-accessory-spec-v1",
+  "proceduralAccessories": {
+    "clips": false,
+    "bows": false,
+    "flowers": false,
+    "headband": false,
+    "bonnet": false,
+    "hat": false,
+    "headphones": false
+  },
+  "accessoriesGlbPath": null,
+  "externalAccessoryGlbPath": null,
+  "externalAccessoryRiggedGlbPath": null,
+  "externalAccessoryAssetId": null,
+  "externalAccessoryName": null,
+  "externalAccessoryFileName": null,
+  "externalAccessoryMimeType": null,
+  "externalAccessoryConfig": {
+    "enabled": false,
+    "activeId": null,
+    "fileName": null,
+    "attachTarget": "head",
+    "fitVersion": 2,
+    "autoFitted": false,
+    "posX": 0,
+    "posY": 0,
+    "posZ": 0,
+    "rotXDeg": 0,
+    "rotYDeg": 0,
+    "rotZDeg": 0,
+    "scale": 1,
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1,
+    "lockAspectRatio": true,
+    "materialMode": "original",
+    "color": "#f4b6cc",
+    "roughness": 0.48,
+    "metalness": 0.08
+  }
+}

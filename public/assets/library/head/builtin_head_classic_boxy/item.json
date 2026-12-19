@@ -1,0 +1,23 @@
+{
+  "id": "builtin_head_classic_boxy",
+  "category": "head",
+  "name": "Classic Boxy",
+  "subtitle": "Kepala kotak klasik khas Roblox dengan bevel tegas",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607475,
+  "payload": {
+    "head": {
+      "shape": "classic_boxy",
+      "width": 0.84,
+      "height": 0.74,
+      "depth": 0.76,
+      "topCurve": 0.04,
+      "cornerRadius": 0.048
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

@@ -1,0 +1,23 @@
+{
+  "id": "builtin_body_elder_male",
+  "category": "body",
+  "name": "Lansia Laki-laki",
+  "subtitle": "Postur lansia laki-laki berwibawa dengan bahu sedikit membungkuk alami.",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797477600000,
+  "payload": {
+    "characterType": "elder_male",
+    "bodyProfile": "male_r15_blocky",
+    "bodyScale": {
+      "x": 1.01,
+      "y": 0.98,
+      "z": 1.02
+    },
+    "skinColor": "#ecc0a3"
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

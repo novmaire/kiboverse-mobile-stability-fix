@@ -1,0 +1,16 @@
+{
+  "characterId": "char-1797480322252-b4imh",
+  "updatedAt": 1797481669604,
+  "outfitStyle": "peanuts_varsity_casual",
+  "outfitFitting": {
+    "shirtOversize": 1,
+    "shirtLength": 1,
+    "sleeveSpread": 1,
+    "jeansBaggy": 1.06,
+    "hemStack": 0.006,
+    "shoeScale": 1
+  },
+  "outfitFittingMap": {},
+  "customOutfitFitMap": {},
+  "clothingAssetMeta": null
+}

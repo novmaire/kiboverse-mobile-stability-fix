@@ -1,0 +1,24 @@
+{
+  "id": "builtin_clothing_lumi_pastel_default",
+  "category": "clothing",
+  "name": "Lumi Pastel Original",
+  "subtitle": "Setelan Overall Stroberi",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607562,
+  "payload": {
+    "outfitStyle": "lumi_pastel_default",
+    "outfitFitting": {
+      "shirtOversize": 1,
+      "shirtLength": 1,
+      "sleeveSpread": 1,
+      "jeansBaggy": 1,
+      "hemStack": 0,
+      "shoeScale": 1
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

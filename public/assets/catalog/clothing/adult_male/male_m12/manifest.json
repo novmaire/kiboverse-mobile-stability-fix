@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "collection": "P2.2.1 Adult Male Clothing Collection",
+  "version": "2.2.1",
+  "id": "male_m12",
+  "code": "M12",
+  "name": "M12 · Cream Navy Red Jersey 23",
+  "subtitle": "Jersey Krem-Navy-Merah 23 & Jeans Biru Muda",
+  "referencePhoto": {
+    "number": "16",
+    "file": "IMG_2699.jpeg",
+    "note": "Shoes not visible in photo; optional neutral white/navy athletic sneakers included. Original KB/1963/CALIFORNIA crest."
+  },
+  "geometryFormat": "native_procedural_r15_skinned",
+  "geometryPath": "procedural://male_m12",
+  "thumbnailPath": "/assets/catalog/clothing/adult_male/male_m12/thumbnail.png",
+  "materialPath": "/assets/catalog/clothing/adult_male/male_m12/material.json",
+  "hasBakedBodyOrHead": false,
+  "roles": [
+    "citizen",
+    "student"
+  ],
+  "contexts": [
+    "sports",
+    "casual",
+    "outdoor"
+  ],
+  "formality": "sportswear",
+  "compatibleGenders": [
+    "male",
+    "neutral"
+  ],
+  "compatibleAgeGroups": [
+    "adult",
+    "teen",
+    "elder",
+    "child"
+  ],
+  "compatibleBodyTypes": [
+    "male_standard",
+    "female_standard",
+    "male_adult",
+    "female_adult",
+    "boy_child",
+    "girl_child",
+    "neutral_adult",
+    "elder_male",
+    "elder_female"
+  ],
+  "components": [
+    {
+      "id": "male_m12_top",
+      "slot": "top",
+      "proceduralPart": "top",
+      "layeringPriority": 30,
+      "primaryColor": "#e6dcc6",
+      "secondaryColor": "#26364e",
+      "accentColor": "#a84239",
+      "material": "mesh_jersey",
+      "motif": "jersey_23",
+      "cut": "oversized"
+    },
+    {
+      "id": "male_m12_bottom",
+      "slot": "bottom",
+      "proceduralPart": "bottom",
+      "layeringPriority": 20,
+      "primaryColor": "#9aafc0",
+      "secondaryColor": "#becfd9",
+      "accentColor": "#c9b898",
+      "material": "denim",
+      "motif": "washed_fade",
+      "cut": "wide_baggy"
+    },
+    {
+      "id": "male_m12_shoe",
+      "slot": "footwear",
+      "proceduralPart": "footwear",
+      "layeringPriority": 15,
+      "primaryColor": "#ecece9",
+      "secondaryColor": "#26364e",
+      "accentColor": "#a84239",
+      "material": "mesh_rubber",
+      "motif": "panel_tone",
+      "cut": "low_top"
+    }
+  ]
+}

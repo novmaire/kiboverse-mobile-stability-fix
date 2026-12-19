@@ -1,0 +1,15 @@
+{
+  "characterId": "builtin-lumi-standar-utama",
+  "proceduralAccessories": {
+    "clips": false,
+    "bows": false,
+    "flowers": false,
+    "headband": false,
+    "bonnet": false,
+    "hat": false,
+    "headphones": false
+  },
+  "externalAccessoryConfig": null,
+  "accessoryAssetMeta": null,
+  "updatedAt": 1797458659849
+}

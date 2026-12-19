@@ -1,0 +1,23 @@
+{
+  "id": "builtin_body_female_adult",
+  "category": "body",
+  "name": "Perempuan Dewasa",
+  "subtitle": "Postur perempuan dewasa lebih jenjang dengan proporsi elegan dan rapi.",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797477600000,
+  "payload": {
+    "characterType": "female_adult",
+    "bodyProfile": "lumi_default",
+    "bodyScale": {
+      "x": 1,
+      "y": 1.06,
+      "z": 1
+    },
+    "skinColor": "#ecc0a3"
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

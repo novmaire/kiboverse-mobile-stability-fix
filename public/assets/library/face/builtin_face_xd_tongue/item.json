@@ -1,0 +1,42 @@
+{
+  "id": "builtin_face_xd_tongue",
+  "category": "face",
+  "name": "Playful XD :D",
+  "subtitle": "Mata >< ceria, alis titik miring & senyum :D lidah",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607446,
+  "payload": {
+    "faceStyle": "xd_tongue",
+    "eyeConfig": {
+      "size": 1,
+      "width": 1,
+      "height": 1,
+      "spacing": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "tiltDeg": 0,
+      "irisColor": "default",
+      "irisSize": 1,
+      "pupilSize": 1,
+      "lashLength": 1,
+      "lashThickness": 1,
+      "highlightIntensity": 1,
+      "browShape": "default",
+      "browThickness": 1,
+      "browSpacing": 1,
+      "browSlit": "default",
+      "blushIntensity": 1
+    },
+    "expression": "netral",
+    "gaze": {
+      "x": 0,
+      "y": 0
+    },
+    "autoBlink": true
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

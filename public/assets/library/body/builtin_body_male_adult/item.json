@@ -1,0 +1,23 @@
+{
+  "id": "builtin_body_male_adult",
+  "category": "body",
+  "name": "Laki-laki Dewasa",
+  "subtitle": "Postur laki-laki dewasa sedikit lebih tinggi dan bidang bahu lebih tegap.",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797477600000,
+  "payload": {
+    "characterType": "male_adult",
+    "bodyProfile": "male_r15_blocky",
+    "bodyScale": {
+      "x": 1.04,
+      "y": 1.08,
+      "z": 1.03
+    },
+    "skinColor": "#ecc0a3"
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}

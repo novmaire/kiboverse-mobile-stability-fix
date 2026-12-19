@@ -1,0 +1,23 @@
+{
+  "id": "builtin_head_slim_boxy",
+  "category": "head",
+  "name": "Slim Boxy",
+  "subtitle": "Siluet wajah lebih ramping dan proporsional",
+  "source": "builtin",
+  "locked": false,
+  "schemaVersion": 1,
+  "createdAt": 1,
+  "updatedAt": 1797397607495,
+  "payload": {
+    "head": {
+      "shape": "slim_boxy",
+      "width": 0.76,
+      "height": 0.74,
+      "depth": 0.72,
+      "topCurve": 0.56,
+      "cornerRadius": 0.105
+    }
+  },
+  "isPermanentSource": true,
+  "assetUrlMap": {}
+}
